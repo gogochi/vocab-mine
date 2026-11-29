@@ -1,0 +1,680 @@
+[
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "1",
+    "prompt": "美術課前要提醒同學「小心！」哪張小卡的拼字正確？",
+    "options": [
+      "Be carefull!",
+      "Be carful!",
+      "Be careful!",
+      "Be carfull!"
+    ],
+    "correct": 2,
+    "answer": "Be careful!",
+    "explanation": "care 加上字尾 -ful 成為形容詞 careful。care 的 e 保留，字尾 -ful 只有一個 l。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "2",
+    "prompt": "班上要為「魔術表演」和「博物館」做英文名牌。哪一組拼字都正確？",
+    "options": [
+      "magic show / museum",
+      "magic show / musuem",
+      "magik show / museum",
+      "magik show / musuem"
+    ],
+    "correct": 0,
+    "answer": "magic show / museum",
+    "explanation": "「魔術」拼作 magic，字尾是 c。「博物館」拼作 museum，中間的字母順序是 s-e-u。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "3",
+    "prompt": "It's dark in here. I can't ___ the sign. Please turn on the light.",
+    "options": [
+      "wait",
+      "wash",
+      "look",
+      "see"
+    ],
+    "correct": 3,
+    "answer": "see",
+    "explanation": "說話者因為太暗而看不見標示，用 see。若要表達主動「看向」某個東西，要用 look at。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "4",
+    "prompt": "集合時間快到了，老師要大家「在門口等我」，她應該怎麼說？",
+    "options": [
+      "Wait at me by the door.",
+      "Wait for me by the door.",
+      "Wait me by the door.",
+      "Wait to me by the door."
+    ],
+    "correct": 1,
+    "answer": "Wait for me by the door.",
+    "explanation": "wait for 加上等待的人或物。me 是 for 的受詞，by the door 是等待的地點。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "5",
+    "prompt": "Mia is sleeping. We need to leave in five minutes. Please ___.",
+    "options": [
+      "wake up she",
+      "wake up her",
+      "wake her up",
+      "wake she up"
+    ],
+    "correct": 2,
+    "answer": "wake her up",
+    "explanation": "wake ... up 的受詞為代名詞時，用受格並放在 wake 和 up 中間。Mia 對應的受格是 her。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "6",
+    "prompt": "The radio is too loud. Grandpa is on the phone. Please ___.",
+    "options": [
+      "turn it off",
+      "turn off it",
+      "turn its off",
+      "turn it of"
+    ],
+    "correct": 0,
+    "answer": "turn it off",
+    "explanation": "radio 用 it 代替。代名詞要放在 turn 和 off 中間，turn it off 表示「把它關掉」。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "7",
+    "prompt": "「有這張地圖，我們可以找到許多地方。」哪一句完整表達了這個意思？",
+    "options": [
+      "Use this map, we can find many places.",
+      "With this map, we can find many place.",
+      "With this map, we can find much places.",
+      "With this map, we can find many places."
+    ],
+    "correct": 3,
+    "answer": "With this map, we can find many places.",
+    "explanation": "With this map 表示「藉著這張地圖」。place 是可數名詞，many 後面接複數 places。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "8",
+    "prompt": "Ella 說：「May I ___ your phone? I want to take a picture ___ it.」兩格應依序填入什麼？",
+    "options": [
+      "with / use",
+      "use / with",
+      "use / use",
+      "with / with"
+    ],
+    "correct": 1,
+    "answer": "use / with",
+    "explanation": "May I 後面接原形動詞 use，表示請求使用手機。第二句已有動詞 take，用介系詞 with 引出拍照的工具。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "9",
+    "prompt": "午餐前，老師請同學養成洗手的習慣。哪個字能完成「Always ___ your hands before lunch.」？",
+    "options": [
+      "wash",
+      "washing",
+      "washes",
+      "to wash"
+    ],
+    "correct": 0,
+    "answer": "wash",
+    "explanation": "這句指示以 Always 強調「一定要、每次都要」。祈使句的動詞仍用原形 wash。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "10",
+    "prompt": "Kim 不敢舉手問問題。要用 Just 鼓勵她「就舉手吧」，接下來應該說什麼？",
+    "options": [
+      "raising your hand.",
+      "you raises your hand.",
+      "raise your hand.",
+      "to raise your hand."
+    ],
+    "correct": 2,
+    "answer": "raise your hand.",
+    "explanation": "Just 放在原形動詞前，語氣像「就……吧」。raise your hand 指舉起你的手。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "11",
+    "prompt": "導覽員輕聲提醒：「The baby is sleeping. ___ quiet, please.」",
+    "options": [
+      "Is",
+      "Are",
+      "Being",
+      "Be"
+    ],
+    "correct": 3,
+    "answer": "Be",
+    "explanation": "quiet 是形容詞，構成肯定祈使句時要加原形 be。句尾的 please 讓語氣較客氣。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "12",
+    "prompt": "這次練習不能再遲到了。哪一句能正確完成叮嚀「___ late this time.」？",
+    "options": [
+      "Don't",
+      "Don't be",
+      "Not are",
+      "Doesn't be"
+    ],
+    "correct": 1,
+    "answer": "Don't be",
+    "explanation": "late 是形容詞。「別遲到」用否定祈使句 Don't be late。this time 表示「這次」。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "13",
+    "prompt": "Mia 正在和弟弟爭吵。媽媽說：「Never ___ with your brother over a game.」",
+    "options": [
+      "fight",
+      "fights",
+      "fighting",
+      "to fight"
+    ],
+    "correct": 0,
+    "answer": "fight",
+    "explanation": "Never 用在祈使句句首表示「絕對不要」，後接原形動詞。fight with someone 表示與某人打架或爭吵。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "14",
+    "prompt": "老師直接對 Ben 說「班，請看黑板。」哪一句的標點和動詞都正確？",
+    "options": [
+      "Ben looks at the board, please.",
+      "Ben, looks at the board, please.",
+      "Ben look at the board please.",
+      "Ben, look at the board, please."
+    ],
+    "correct": 3,
+    "answer": "Ben, look at the board, please.",
+    "explanation": "Ben 是老師正在稱呼的人，名字後加逗號。祈使句用原形 look；please 放在句尾時，前面通常也加逗號。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "15",
+    "prompt": "老師特別加強語氣提醒全班：「做實驗時，務必注意安全。」哪一句的 Do 用法正確？",
+    "options": [
+      "Do been safe in the lab.",
+      "Do be safe in the lab.",
+      "Do are safe in the lab.",
+      "Do being safe in the lab."
+    ],
+    "correct": 1,
+    "answer": "Do be safe in the lab.",
+    "explanation": "肯定祈使句可以用 Do 加強叮嚀。Do 後接原形 be，be safe 表示「注意安全」。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "16",
+    "prompt": "大家想談談園遊會，可是現在還在上課。哪一句同時建議「現在先別說，下課後再一起談」？",
+    "options": [
+      "Let's don't talk now. Let's talk after class.",
+      "Let's not to talk now. Let's talking after class.",
+      "Let's not talk now. Let's talk after class.",
+      "Let's not talk now. Let's to talk after class."
+    ],
+    "correct": 2,
+    "answer": "Let's not talk now. Let's talk after class.",
+    "explanation": "邀請大家一起做某事用 Let's 加原形動詞。否定時把 not 放在 Let's 後。after class 表示「下課後」。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "17",
+    "prompt": "「讓她和老師談談，但是別讓她一個人回家。」兩格如何填？ Let ___ talk with the teacher, but don't let her ___ home alone.",
+    "options": [
+      "she / walks",
+      "her / to walk",
+      "she / walk",
+      "her / walk"
+    ],
+    "correct": 3,
+    "answer": "her / walk",
+    "explanation": "let 後面接受格 her，再接原形動詞。否定祈使句 don't let her walk 中的 walk 同樣用原形。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "18",
+    "prompt": "圖書館員想請學生把門關上。「Close the door, ___?」哪個附加問句適合表達這項請求？",
+    "options": [
+      "will you",
+      "do you",
+      "shall we",
+      "is it"
+    ],
+    "correct": 0,
+    "answer": "will you",
+    "explanation": "一般祈使句要請對方做事時，可在句尾加 will you?，這裡是請學生關門。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "19",
+    "prompt": "主人希望客人多吃一個三明治。課堂上學過的熱情邀請語氣是「Have another sandwich, ___?」",
+    "options": [
+      "don't I",
+      "shall we",
+      "won't you",
+      "isn't it"
+    ],
+    "correct": 2,
+    "answer": "won't you",
+    "explanation": "邀請客人吃東西時，肯定祈使句後可接 won't you?，表達熱情招待的語氣。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "20",
+    "prompt": "第一句是邀同學一起走，第二句是向老師請求准許離開。兩個句尾應依序填什麼？ ① Let's go now, ___? ② Please let us go now, ___?",
+    "options": [
+      "will you / shall we",
+      "shall we / will you",
+      "shall we / shall we",
+      "will you / will you"
+    ],
+    "correct": 1,
+    "answer": "shall we / will you",
+    "explanation": "Let's go 包含說話者和聽者，接 shall we?。第二句的 let us 是請求對方允許「我們」離開，因此接 will you?。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "21",
+    "prompt": "電影五分鐘後開演。Mia 說：「Hurry up, ___ we'll get there in time. Hurry up, ___ we'll miss the first part.」兩格應依序填什麼？",
+    "options": [
+      "or / and",
+      "and / and",
+      "or / or",
+      "and / or"
+    ],
+    "correct": 3,
+    "answer": "and / or",
+    "explanation": "第一句說加快腳步就能準時抵達，用 and 連接照做的結果。第二句提醒再不快點就會錯過開頭，用 or 表示「否則」。"
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "22",
+    "prompt": "依公告，哪一張英文標示牌最適合掛在 Room B 裡？",
+    "options": [
+      "No waiting.",
+      "No running.",
+      "No maps.",
+      "No talking."
+    ],
+    "correct": 1,
+    "answer": "No running.",
+    "explanation": "公告寫著 Don't run in Room B。告示牌上可把 Don't run 簡寫成 No running，用 No 加動名詞表達禁止。No 也可以接名詞，如 No photos（禁止拍照）。",
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "23",
+    "prompt": "Leo 剛吃完午餐，正準備進入 Room A。依公告，他接下來應怎麼做？",
+    "options": [
+      "Wash his hands.",
+      "Wait in Room B.",
+      "Take a photo.",
+      "Follow a map to the bus."
+    ],
+    "correct": 0,
+    "answer": "Wash his hands.",
+    "explanation": "第一條寫著 Wash your hands before you enter Room A，要進入 Room A，必須先洗手。",
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+  },
+  {
+    "unit": "L3　祈使句與生活指示",
+    "number": "24",
+    "prompt": "Nora 搭公車遲到了，抵達時團體已在館內。依公告，她應如何與大家會合？",
+    "options": [
+      "Go straight to Room B and look for the class.",
+      "Call a friend and ask the class to come outside.",
+      "Wait by the front desk for the guide.",
+      "Follow another class into Room A."
+    ],
+    "correct": 2,
+    "answer": "Wait by the front desk for the guide.",
+    "explanation": "公告要求較晚到的人在服務臺旁等候導覽員。即使知道同學在館內，也應先依集合指示等候。",
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "1",
+    "prompt": "Mia plays the drums, and her friends play the guitar and sing. They make music together. They are a ____.",
+    "options": [
+      "stage",
+      "band",
+      "concert",
+      "music video"
+    ],
+    "correct": 1,
+    "answer": "band",
+    "explanation": "band 指一起演奏的樂團。stage 是舞臺，concert 是演唱會，music video 是音樂影片。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "2",
+    "prompt": "Eva has a new music video. Which sentence asks her friends to watch it?",
+    "options": [
+      "Be ready for the concert.",
+      "Shake hands with the reporter.",
+      "Listen to the band on the radio.",
+      "Take a look at my new music video."
+    ],
+    "correct": 3,
+    "answer": "Take a look at my new music video.",
+    "explanation": "take a look at 後面接想請對方看的事物，這裡是 Eva 的新音樂影片。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "3",
+    "prompt": "Ben has the band's new song on his phone. Which pair completes the dialogue?\nBen: I'll ____ the song for you.\nMay: Great! Let's ____ it together.",
+    "options": [
+      "play / listen to",
+      "listen to / play to",
+      "play to / listen",
+      "listen / play"
+    ],
+    "correct": 0,
+    "answer": "play / listen to",
+    "explanation": "play the song 指播放歌曲。listen 後面要接受詞 it，需用 listen to it。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "4",
+    "prompt": "After the concert, June asks the singer questions and writes a story for the school paper. What is June's job here?",
+    "options": [
+      "A singer.",
+      "A fan in the music video.",
+      "A reporter.",
+      "A member of the band."
+    ],
+    "correct": 2,
+    "answer": "A reporter.",
+    "explanation": "June 訪問歌手，又為校刊寫報導，因此她在這個情境中擔任記者（reporter）。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "5",
+    "prompt": "Leo answers, “It's ten past six.” What did Amy ask him?",
+    "options": [
+      "What day is it today?",
+      "What time is it now?",
+      "What's the date today?",
+      "What time do you go home?"
+    ],
+    "correct": 1,
+    "answer": "What time is it now?",
+    "explanation": "It's ten past six. 用 It 作主詞報現在的時間。問現在幾點可用 What time is it now?"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "6",
+    "prompt": "Kai 要問「你哥哥幾點準備好上臺？」哪一句的問句結構正確？",
+    "options": [
+      "What time does your brother get ready to go on stage?",
+      "What time do your brother get ready to go on stage?",
+      "What time does your brother gets ready to go on stage?",
+      "What time is your brother get ready to go on stage?"
+    ],
+    "correct": 0,
+    "answer": "What time does your brother get ready to go on stage?",
+    "explanation": "your brother 是第三人稱單數，問句用 does；後面的動詞還原為 get。get ready to go on stage 是準備好上臺。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "7",
+    "prompt": "Sue: ____\nMax: It's Thursday today.",
+    "options": [
+      "What time is it now?",
+      "What's the date today?",
+      "When is the concert?",
+      "What day is it today?"
+    ],
+    "correct": 3,
+    "answer": "What day is it today?",
+    "explanation": "Thursday 是星期四。詢問今天星期幾用 What day is it today?，回答可用 It 作主詞。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "8",
+    "prompt": "The date on the ticket is March 21st. How do you read the date aloud?",
+    "options": [
+      "March twelve-first.",
+      "March twenty-one.",
+      "March twenty-first.",
+      "March twenty-oneth."
+    ],
+    "correct": 2,
+    "answer": "March twenty-first.",
+    "explanation": "日期中的 21st 讀作 twenty-first。twenty-one 是基數；表示幾號要用序數。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "9",
+    "prompt": "What does the answer “It's on May 3rd” tell us in this dialogue?\nAnn: When is the meet-and-greet?\nBo: It's on May 3rd.",
+    "options": [
+      "The date of the event.",
+      "The time on the clock.",
+      "The name of the band.",
+      "The day of the week."
+    ],
+    "correct": 0,
+    "answer": "The date of the event.",
+    "explanation": "When 可詢問活動何時舉行。May 3rd 提供的是日期，即 5 月 3 日；這句話沒有說明星期幾或幾點。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "10",
+    "prompt": "Ada 要填寫表格上的日期。朋友回答 “It's October 2nd.” 她剛才問的是哪一句？",
+    "options": [
+      "What day is your party?",
+      "What time does the show start?",
+      "What day is it today?",
+      "What's the date today?"
+    ],
+    "correct": 3,
+    "answer": "What's the date today?",
+    "explanation": "October 2nd 是 10 月 2 日，回答的是日期。What's the date today? 可以用來詢問今天是幾月幾號。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "11",
+    "prompt": "電子鐘顯示 8:05。如果直接依序念出小時和分鐘，應該怎麼說？",
+    "options": [
+      "Eight fifty.",
+      "Eight oh five.",
+      "Five oh eight.",
+      "Eight five o'clock."
+    ],
+    "correct": 1,
+    "answer": "Eight oh five.",
+    "explanation": "8:05 的小時是 eight，兩位數分鐘 05 讀作 oh five。eight fifty 是 8:50。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "12",
+    "prompt": "聽到廣播說 “It's half past three.”，你應該看到鐘面上顯示幾點？",
+    "options": [
+      "2:30",
+      "3:15",
+      "3:30",
+      "4:30"
+    ],
+    "correct": 2,
+    "answer": "3:30",
+    "explanation": "half 是半小時，past 表示「過了」。half past three 是三點過半小時，即 3:30。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "13",
+    "prompt": "The concert starts at 7:45. Which message gives the same time?",
+    "options": [
+      "It starts at a quarter past seven.",
+      "It starts at a quarter to seven.",
+      "It starts at a quarter past eight.",
+      "It starts at a quarter to eight."
+    ],
+    "correct": 3,
+    "answer": "It starts at a quarter to eight.",
+    "explanation": "7:45 距離八點還有十五分鐘。a quarter 是十五分鐘，to 後面接下一個鐘點 eight。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "14",
+    "prompt": "Which sentence correctly tells the time when the clock shows exactly 9:00?",
+    "options": [
+      "It's nine thirty o'clock.",
+      "It's nine o'clock.",
+      "It's a quarter to nine.",
+      "It's nine past nine."
+    ],
+    "correct": 1,
+    "answer": "It's nine o'clock.",
+    "explanation": "o'clock 用來表示整點。鐘面顯示 9:00 時就讀作 nine o'clock；若是九點半，則可讀作 nine thirty。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "15",
+    "prompt": "演唱會購票系統在週六中午開始售票，到了週日剛開始的午夜就關閉。哪個畫面的時間完全相符？",
+    "options": [
+      "Open: Sat. 12 a.m. / Close: Sun. 12 p.m.",
+      "Open: Sat. 12 p.m. / Close: Sun. 12 p.m.",
+      "Open: Sat. 12 p.m. / Close: Sun. 12 a.m.",
+      "Open: Sat. 12 a.m. / Close: Sun. 12 a.m."
+    ],
+    "correct": 2,
+    "answer": "Open: Sat. 12 p.m. / Close: Sun. 12 a.m.",
+    "explanation": "週六中午是 Saturday at noon，在購票畫面標成「Sat. 12 p.m.」；週日剛開始的午夜是 Sunday at midnight，標成「Sun. 12 a.m.」。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "16",
+    "prompt": "Which line on the concert poster spells and capitalizes both the day and the month correctly?",
+    "options": [
+      "Wednesday, February 4th",
+      "Wensday, February 4th",
+      "wednesday, February 4th",
+      "Wednesday, february 4th"
+    ],
+    "correct": 0,
+    "answer": "Wednesday, February 4th",
+    "explanation": "星期和月份都要大寫字首。Wednesday 的拼字保留 d，February 的字首是大寫 F。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "17",
+    "prompt": "The band practices every Monday. Which sentence clearly tells us the same thing?",
+    "options": [
+      "The band practices this Monday.",
+      "The band practices on Mondays.",
+      "The band practices next Monday.",
+      "The band practices on Monday morning this week."
+    ],
+    "correct": 1,
+    "answer": "The band practices on Mondays.",
+    "explanation": "on Mondays 的複數 Mondays 表示每逢星期一，與 every Monday 相同。this Monday 和 next Monday 各指某一次。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "18",
+    "prompt": "Choose the words for the concert notice.\n“Our concert is ____ winter. It starts ____ six ____ Friday evening.”",
+    "options": [
+      "on / at / in",
+      "in / on / at",
+      "in / at / on",
+      "at / in / on"
+    ],
+    "correct": 2,
+    "answer": "in / at / on",
+    "explanation": "季節用 in winter，明確時刻用 at six。限定在星期五的傍晚，整組用 on Friday evening。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "19",
+    "prompt": "The band made its first music video ____ 2025. It came out ____ November, ____ November 1st.",
+    "options": [
+      "in / in / on",
+      "in / on / at",
+      "on / in / on",
+      "at / in / in"
+    ],
+    "correct": 0,
+    "answer": "in / in / on",
+    "explanation": "年份與月份各用 in；完整日期則用 on，所以是 in 2025、in November、on November 1st。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "20",
+    "prompt": "Which sentence uses the usual time expressions for both parts of the day?",
+    "options": [
+      "We practice at the morning and play concerts in night.",
+      "We practice on the morning and play concerts on night.",
+      "We practice in the morning and play concerts in night.",
+      "We practice in the morning and play concerts at night."
+    ],
+    "correct": 3,
+    "answer": "We practice in the morning and play concerts at night.",
+    "explanation": "泛指早上用 in the morning，泛指夜間用 at night。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "21",
+    "prompt": "Jill 寫了一則行程提醒。哪一則的時間用語都正確？",
+    "options": [
+      "We practice on every Friday. The concert is on tomorrow.",
+      "We practiced on last Friday. The concert is in this Sunday.",
+      "We practice every Friday. The concert is tomorrow.",
+      "We practiced at yesterday. The concert is on next Sunday."
+    ],
+    "correct": 2,
+    "answer": "We practice every Friday. The concert is tomorrow.",
+    "explanation": "every Friday 與 tomorrow 直接作時間副詞。last Friday、this Sunday、next Sunday、yesterday 在這些句子中也都直接使用。"
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "22",
+    "prompt": "Which activity is part of the band's Saturday meet-and-greet?",
+    "options": [
+      "Making music at school.",
+      "Playing with a dog in a music video.",
+      "Singing the first song on the big stage.",
+      "Shaking hands with the fans."
+    ],
+    "correct": 3,
+    "answer": "Shaking hands with the fans.",
+    "explanation": "見面會在週六中午。文中寫道「You can shake hands with the band there.」，表示粉絲可以在現場與樂團成員握手。",
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "23",
+    "prompt": "Nora gets to the park at two o'clock on Saturday afternoon. How long is it until the concert starts?",
+    "options": [
+      "Thirty minutes.",
+      "Fifteen minutes.",
+      "One hour.",
+      "Two hours."
+    ],
+    "correct": 1,
+    "answer": "Fifteen minutes.",
+    "explanation": "Nora 在下午 2:00 抵達，演唱會下午 2:15 開始，相差 15 分鐘。這裡要看演唱會的時間，而非見面會的 noon。",
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+  },
+  {
+    "unit": "L4　時間、星期與日期",
+    "number": "24",
+    "prompt": "Which caption belongs with a photo from Sunday morning?",
+    "options": [
+      "The Blue Cats are making music at school.",
+      "The fans are cheering after the first song.",
+      "A little dog is in the band's new music video.",
+      "Everyone is shaking hands at the meet-and-greet."
+    ],
+    "correct": 2,
+    "answer": "A little dog is in the band's new music video.",
+    "explanation": "週日上午的行程是和小狗拍音樂影片；在學校做音樂是平日的活動，見面會與演唱會都在週六。",
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+  }
+]

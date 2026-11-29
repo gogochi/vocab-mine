@@ -4,6 +4,11 @@ const subjects = {
     color: "#efa38a",
     scope: "論語選、背影、心囚、貪睡的長頸鹿與語文常識",
   },
+  english: {
+    name: "英文",
+    color: "#c7bfdd",
+    scope: "L3 祈使句與教室規則、L4 時間日期與音樂活動",
+  },
   math: {
     name: "數學",
     color: "#f4ce66",
