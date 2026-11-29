@@ -31,6 +31,37 @@ const subjects = {
   },
 };
 const main = document.querySelector("main");
+const soundKey = "vocab-mine.exam-patrol.sound";
+const soundButton = document.getElementById("sound-toggle");
+const player = new Audio();
+player.volume = 0.65;
+let soundEnabled = true;
+try {
+  soundEnabled = localStorage.getItem(soundKey) !== "off";
+} catch {
+  // The toggle still works for this visit when storage is unavailable.
+}
+function displaySoundSetting() {
+  soundButton.setAttribute("aria-pressed", String(soundEnabled));
+  soundButton.textContent = soundEnabled ? "音效開" : "音效關";
+  if (!soundEnabled) player.pause();
+}
+function playCue(name) {
+  if (!soundEnabled) return;
+  player.src = "assets/sounds/" + name + ".mp3";
+  player.play().catch(() => {});
+}
+displaySoundSetting();
+soundButton.addEventListener("click", () => {
+  soundEnabled = !soundEnabled;
+  displaySoundSetting();
+  try {
+    localStorage.setItem(soundKey, soundEnabled ? "on" : "off");
+  } catch {
+    // Keep the in-memory setting.
+  }
+  if (soundEnabled) playCue("dispatch");
+});
 const byId = new Map();
 const storeKey = "vocab-mine.exam-patrol.2026-v1";
 const fresh = () => ({ runs: {}, wrong: {} });
@@ -236,6 +267,7 @@ function shuffle(ids) {
 }
 function startRun(ids, label, scope) {
   if (!ids.length) return;
+  playCue("dispatch");
   const existing = orderedRuns().find(
     (r) =>
       !r.finished &&
@@ -521,6 +553,7 @@ function accepted(q, v) {
 function grade(r, q, a, ok) {
   a.shown = true;
   a.ok = ok;
+  playCue(ok ? "correct" : "oops");
   if (ok) delete state.wrong[q.id];
   else state.wrong[q.id] = Date.now();
   r.updated = Date.now();
@@ -717,6 +750,7 @@ main.addEventListener("keydown", (e) => {
   }
 });
 main.addEventListener("click", (e) => {
+  if (e.target.closest('a[href^="#quiz/"]')) playCue("dispatch");
   const el = e.target.closest("[data-act]");
   if (!el || el.disabled) return;
   const act = el.dataset.act,
@@ -810,6 +844,7 @@ main.addEventListener("click", (e) => {
   } else if (act === "next" && typeof a.ok === "boolean") {
     if (r.at === r.ids.length - 1) {
       r.finished = true;
+      playCue("finish");
       r.updated = Date.now();
       persist();
       location.hash = "result/" + r.id;
@@ -839,6 +874,10 @@ async function init() {
   );
   window.addEventListener("hashchange", () => show());
   window.addEventListener("storage", (e) => {
+    if (e.key === soundKey) {
+      soundEnabled = e.newValue !== "off";
+      displaySoundSetting();
+    }
     if (e.key === storeKey) {
       state = readState();
       show(false);
