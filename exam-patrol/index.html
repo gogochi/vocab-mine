@@ -34,11 +34,28 @@
           <a href="#home" data-tab="home">測驗大廳</a
           ><a href="#mistakes" data-tab="mistakes"
             >錯題簿 <span id="wrong-count">0</span></a
-          ><a href="#records" data-tab="records">作答紀錄</a>
+          ><a href="#records" data-tab="records">作答紀錄</a
+          ><a href="#updates" data-tab="updates">更新紀錄</a>
         </nav>
       </div>
     </header>
     <main id="main" tabindex="-1"><p class="loading">正在載入題庫……</p></main>
+    <template id="updates-page">
+      <div class="screen">
+        <a class="crumb" href="#home">←　測驗大廳</a>
+        <section class="frame">
+          <h1>更新紀錄</h1>
+          <h2><time datetime="2026-11-29">2026 年 11 月 29 日</time></h2>
+          <ul class="changes">
+            <li><strong>作答音效</strong>開始、答對、答錯和完成測驗各有一段原創音效。點頁首的「音效開」即可靜音，下次開啟會記住設定。</li>
+            <li><strong>三科全面改為選擇題</strong>生物、公民、歷史都能直接點選答案。國文、數學、理化保留原有的打字題。</li>
+            <li><strong>已做題目標記</strong>做過的題目會打上勾號，從測驗大廳和單元列表都能查看已做題數。</li>
+            <li><strong>新增理化與歷史</strong>理化新增 33 題、歷史新增 35 題，部分題目附圖解。六科共 182 題。</li>
+            <li><strong>測驗大廳開站</strong>首批開放國文、數學、公民、生物四科，可按科目或單元練習，也能跨科隨機抽 10 題，或從錯題簿重練。</li>
+          </ul>
+        </section>
+      </div>
+    </template>
     <footer>
       <span>特訓派出所 <b>✦</b> 七年級第二次段考</span
       ><span>作答進度保存在此瀏覽器</span>

@@ -715,7 +715,7 @@ function show(scroll = true) {
   document.querySelectorAll("[data-tab]").forEach((a) => {
     const on =
       a.dataset.tab ===
-      (["mistakes", "records"].includes(page) ? page : "home");
+      (["mistakes", "records", "updates"].includes(page) ? page : "home");
     a.classList.toggle("active", on);
     if (on) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -726,6 +726,8 @@ function show(scroll = true) {
   else if (page === "result") result(id);
   else if (page === "mistakes") mistakes();
   else if (page === "records") records();
+  else if (page === "updates")
+    main.replaceChildren(document.getElementById("updates-page").content.cloneNode(true));
   else missing();
   if (scroll) {
     window.scrollTo({ top: 0, behavior: "instant" });
