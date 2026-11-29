@@ -666,6 +666,46 @@ textarea {
   font-size: 12px;
   font-weight: 700;
 }
+.attempt-new {
+  font-size: 13px;
+  color: #515e65;
+}
+.question-overview {
+  margin-top: 20px;
+  border-top: 1px dashed #a8aca6;
+  padding-top: 12px;
+}
+.question-overview summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+.question-overview p {
+  font-size: 14px;
+}
+.question-overview h3 {
+  font-size: 16px;
+  margin: 14px 0 5px;
+}
+.question-overview ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.question-chip {
+  border: 1px solid #a8aca6;
+  background: white;
+  padding: 2px 8px;
+  font-size: 14px;
+}
+.question-chip.done {
+  background: #e4f0e2;
+  border-color: #498159;
+  color: #285936;
+  font-weight: 700;
+}
 .stamp.bad {
   background: #fff0e9;
   border-color: #af6857;

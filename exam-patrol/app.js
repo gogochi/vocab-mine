@@ -103,6 +103,30 @@ const action = (name, label, cls = "", attrs = "") =>
   "</button>";
 const countDone = (r) =>
   Object.values(r.responses).filter((x) => typeof x.ok === "boolean").length;
+// Rebuild from submitted responses so earlier runs and retries share one mark.
+function attemptedQuestions() {
+  const attempted = new Set();
+  for (const run of Object.values(state.runs)) {
+    for (const [id, response] of Object.entries(run.responses)) {
+      if (
+        response.shown &&
+        (Number.isInteger(response.choice) || response.value?.trim())
+      ) {
+        attempted.add(id);
+      }
+    }
+  }
+  return attempted;
+}
+function progressText(items, attempted) {
+  return (
+    "已做 " +
+    items.filter((q) => attempted.has(q.id)).length +
+    " / " +
+    items.length +
+    " 題"
+  );
+}
 function orderedRuns() {
   return Object.values(state.runs).sort((a, b) => b.updated - a.updated);
 }
@@ -120,6 +144,7 @@ function resumed(r) {
   );
 }
 function home() {
+  const attempted = attemptedQuestions();
   const resume = orderedRuns().find((r) => !r.finished);
   const cards = Object.entries(subjects)
     .map(
@@ -131,8 +156,8 @@ function home() {
         '"><div class="card-top"><span class="iconbox"><img width="40" height="40" alt="" src="assets/' +
         key +
         '.png"></span><span class="card-count">' +
-        s.items.length +
-        ' 題</span></div><div class="card-body"><h3>' +
+        progressText(s.items, attempted) +
+        '</span></div><div class="card-body"><h3>' +
         s.name +
         "</h3><p>" +
         s.scope +
@@ -155,19 +180,26 @@ function subjectPage(key) {
   const s = subjects[key];
   if (!s) return missing();
   const unitNames = [...new Set(s.items.map((q) => q.unit))];
-  const units = unitNames
-    .map(
-      (name, i) =>
-        '<button type="button" class="unit" data-act="start-unit" data-subject="' +
-        key +
-        '" data-unit="' +
-        i +
-        '"><span>' +
-        escape(name.replaceAll("｜", " · ")) +
-        "</span><span>" +
-        s.items.filter((q) => q.unit === name).length +
-        " 題　→</span></button>",
-    )
+  const attempted = attemptedQuestions();
+  const groups = unitNames.map((name) =>
+    s.items.filter((q) => q.unit === name),
+  );
+  const units = groups
+    .map((items, i) => {
+      const name = escape(items[0].unit.replaceAll("｜", " · "));
+      return `<button type="button" class="unit" data-act="start-unit" data-subject="${key}" data-unit="${i}"><span>${name}</span><span>${progressText(items, attempted)}　→</span></button>`;
+    })
+    .join("");
+  const questionList = groups
+    .map((items) => {
+      const labels = items
+        .map((q) => {
+          const done = attempted.has(q.id);
+          return `<li class="question-chip${done ? " done" : ""}">${done ? "✓ " : ""}第 ${escape(q.number)} 題<span class="sr">，${done ? "已做過" : "尚未作答"}</span></li>`;
+        })
+        .join("");
+      return `<h3>${escape(items[0].unit)}</h3><ul>${labels}</ul>`;
+    })
     .join("");
   const resume = orderedRuns().find(
     (r) => !r.finished && r.scope.startsWith(key + ":"),
@@ -192,7 +224,7 @@ function subjectPage(key) {
     (resume ? resumed(resume) : "") +
     '<div class="section-title"><h2>依單元練習</h2></div><div class="unit-list">' +
     units +
-    "</div></section></div>";
+    `</div><details class="question-overview"><summary>查看各題作答狀態</summary><p>✓ 代表已做過的題目</p>${questionList}</details></section></div>`;
 }
 function shuffle(ids) {
   const a = ids.slice();
@@ -418,7 +450,10 @@ function renderQuiz(runId) {
     escape(q.unit) +
     "　第 " +
     escape(q.number) +
-    " 題</span>" +
+    " 題</span> " +
+    (attemptedQuestions().has(id)
+      ? '<span class="stamp">✓ 已做過</span>'
+      : '<span class="attempt-new">尚未作答</span>') +
     '<h1 class="qtitle">' +
     formula(q.prompt) +
     "</h1>" +
