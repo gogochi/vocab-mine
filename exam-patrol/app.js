@@ -315,6 +315,13 @@ function questionMaterial(q) {
 function getResponse(r, id) {
   return (r.responses[id] ??= { value: "", choice: null, shown: false });
 }
+function questionForResponse(q, a) {
+  // A submitted written response keeps the prompt and grading rubric it used.
+  if (q.previousWritten && a.shown && a.choice == null && a.value?.trim()) {
+    return { ...q, ...q.previousWritten, options: undefined };
+  }
+  return q;
+}
 function keyAnswer(q) {
   return q.options
     ? String.fromCharCode(65 + q.correct) + "．" + q.options[q.correct]
@@ -331,11 +338,12 @@ function renderQuiz(runId) {
   const r = state.runs[runId];
   if (!r) return missing();
   if (r.finished) return result(runId);
-  const id = r.ids[r.at],
-    q = byId.get(id);
-  if (!q) return missing();
-  const a = getResponse(r, id),
-    marked = typeof a.ok === "boolean";
+  const id = r.ids[r.at];
+  const question = byId.get(id);
+  if (!question) return missing();
+  const a = getResponse(r, id);
+  const q = questionForResponse(question, a);
+  const marked = typeof a.ok === "boolean";
   let inputs = "";
   if (q.options) {
     inputs =
@@ -380,6 +388,13 @@ function renderQuiz(runId) {
       '<p class="response"><b>你的作答　</b>' +
       formula(userAnswer(q, a)) +
       "</p>";
+  }
+  if (q.previousWritten && !a.shown && a.value?.trim()) {
+    inputs =
+      '<p class="response"><b>之前的草稿　</b>' +
+      formula(a.value) +
+      "</p>" +
+      inputs;
   }
   let feedback = "";
   if (a.shown) {
@@ -511,7 +526,8 @@ function grade(r, q, a, ok) {
   r.updated = Date.now();
   persist();
 }
-function reviewRow(q, a) {
+function reviewRow(question, a) {
+  const q = questionForResponse(question, a);
   return (
     '<details class="review-detail"><summary><span class="stamp ' +
     (a.ok ? "" : "bad") +
@@ -554,7 +570,14 @@ function result(runId) {
     correct +
     " 題，還要再練 " +
     (r.ids.length - correct) +
-    ' 題。簡答依自評結果計入。</p><div class="actions">' +
+    " 題。" +
+    (r.ids.some((id) => {
+      const q = questionForResponse(byId.get(id), r.responses[id]);
+      return !q.options && !q.accept;
+    })
+      ? "簡答依自評結果計入。"
+      : "") +
+    '</p><div class="actions">' +
     (r.ids.some((id) => r.responses[id]?.ok === false)
       ? action("retry", "重練本次錯題", "redbtn", 'data-run="' + r.id + '"')
       : "") +
