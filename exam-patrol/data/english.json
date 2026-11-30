@@ -11,7 +11,8 @@
     ],
     "correct": 2,
     "answer": "Be careful!",
-    "explanation": "care 加上字尾 -ful 成為形容詞 careful。care 的 e 保留，字尾 -ful 只有一個 l。"
+    "explanation": "care 加上字尾 -ful 成為形容詞 careful。care 的 e 保留，字尾 -ful 只有一個 l。",
+    "concept": "word"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -25,7 +26,8 @@
     ],
     "correct": 0,
     "answer": "magic show / museum",
-    "explanation": "「魔術」拼作 magic，字尾是 c。「博物館」拼作 museum，中間的字母順序是 s-e-u。"
+    "explanation": "「魔術」拼作 magic，字尾是 c。「博物館」拼作 museum，中間的字母順序是 s-e-u。",
+    "concept": "word"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -39,7 +41,8 @@
     ],
     "correct": 3,
     "answer": "see",
-    "explanation": "說話者因為太暗而看不見標示，用 see。若要表達主動「看向」某個東西，要用 look at。"
+    "explanation": "說話者因為太暗而看不見標示，用 see。若要表達主動「看向」某個東西，要用 look at。",
+    "concept": "phrases"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -53,7 +56,8 @@
     ],
     "correct": 1,
     "answer": "Wait for me by the door.",
-    "explanation": "wait for 加上等待的人或物。me 是 for 的受詞，by the door 是等待的地點。"
+    "explanation": "wait for 加上等待的人或物。me 是 for 的受詞，by the door 是等待的地點。",
+    "concept": "phrases"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -67,7 +71,8 @@
     ],
     "correct": 2,
     "answer": "wake her up",
-    "explanation": "wake ... up 的受詞為代名詞時，用受格並放在 wake 和 up 中間。Mia 對應的受格是 her。"
+    "explanation": "wake ... up 的受詞為代名詞時，用受格並放在 wake 和 up 中間。Mia 對應的受格是 her。",
+    "concept": "pronoun"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -81,7 +86,8 @@
     ],
     "correct": 0,
     "answer": "turn it off",
-    "explanation": "radio 用 it 代替。代名詞要放在 turn 和 off 中間，turn it off 表示「把它關掉」。"
+    "explanation": "radio 用 it 代替。代名詞要放在 turn 和 off 中間，turn it off 表示「把它關掉」。",
+    "concept": "pronoun"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -95,7 +101,8 @@
     ],
     "correct": 3,
     "answer": "With this map, we can find many places.",
-    "explanation": "With this map 表示「藉著這張地圖」。place 是可數名詞，many 後面接複數 places。"
+    "explanation": "With this map 表示「藉著這張地圖」。place 是可數名詞，many 後面接複數 places。",
+    "concept": "phrases"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -109,7 +116,8 @@
     ],
     "correct": 1,
     "answer": "use / with",
-    "explanation": "May I 後面接原形動詞 use，表示請求使用手機。第二句已有動詞 take，用介系詞 with 引出拍照的工具。"
+    "explanation": "May I 後面接原形動詞 use，表示請求使用手機。第二句已有動詞 take，用介系詞 with 引出拍照的工具。",
+    "concept": "phrases"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -123,7 +131,8 @@
     ],
     "correct": 0,
     "answer": "wash",
-    "explanation": "這句指示以 Always 強調「一定要、每次都要」。祈使句的動詞仍用原形 wash。"
+    "explanation": "這句指示以 Always 強調「一定要、每次都要」。祈使句的動詞仍用原形 wash。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -137,7 +146,8 @@
     ],
     "correct": 2,
     "answer": "raise your hand.",
-    "explanation": "Just 放在原形動詞前，語氣像「就……吧」。raise your hand 指舉起你的手。"
+    "explanation": "Just 放在原形動詞前，語氣像「就……吧」。raise your hand 指舉起你的手。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -151,7 +161,8 @@
     ],
     "correct": 3,
     "answer": "Be",
-    "explanation": "quiet 是形容詞，構成肯定祈使句時要加原形 be。句尾的 please 讓語氣較客氣。"
+    "explanation": "quiet 是形容詞，構成肯定祈使句時要加原形 be。句尾的 please 讓語氣較客氣。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -165,7 +176,8 @@
     ],
     "correct": 1,
     "answer": "Don't be",
-    "explanation": "late 是形容詞。「別遲到」用否定祈使句 Don't be late。this time 表示「這次」。"
+    "explanation": "late 是形容詞。「別遲到」用否定祈使句 Don't be late。this time 表示「這次」。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -179,7 +191,8 @@
     ],
     "correct": 0,
     "answer": "fight",
-    "explanation": "Never 用在祈使句句首表示「絕對不要」，後接原形動詞。fight with someone 表示與某人打架或爭吵。"
+    "explanation": "Never 用在祈使句句首表示「絕對不要」，後接原形動詞。fight with someone 表示與某人打架或爭吵。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -193,7 +206,8 @@
     ],
     "correct": 3,
     "answer": "Ben, look at the board, please.",
-    "explanation": "Ben 是老師正在稱呼的人，名字後加逗號。祈使句用原形 look；please 放在句尾時，前面通常也加逗號。"
+    "explanation": "Ben 是老師正在稱呼的人，名字後加逗號。祈使句用原形 look；please 放在句尾時，前面通常也加逗號。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -207,7 +221,8 @@
     ],
     "correct": 1,
     "answer": "Do be safe in the lab.",
-    "explanation": "肯定祈使句可以用 Do 加強叮嚀。Do 後接原形 be，be safe 表示「注意安全」。"
+    "explanation": "肯定祈使句可以用 Do 加強叮嚀。Do 後接原形 be，be safe 表示「注意安全」。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -221,7 +236,8 @@
     ],
     "correct": 2,
     "answer": "Let's not talk now. Let's talk after class.",
-    "explanation": "邀請大家一起做某事用 Let's 加原形動詞。否定時把 not 放在 Let's 後。after class 表示「下課後」。"
+    "explanation": "邀請大家一起做某事用 Let's 加原形動詞。否定時把 not 放在 Let's 後。after class 表示「下課後」。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -235,7 +251,8 @@
     ],
     "correct": 3,
     "answer": "her / walk",
-    "explanation": "let 後面接受格 her，再接原形動詞。否定祈使句 don't let her walk 中的 walk 同樣用原形。"
+    "explanation": "let 後面接受格 her，再接原形動詞。否定祈使句 don't let her walk 中的 walk 同樣用原形。",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -249,7 +266,8 @@
     ],
     "correct": 0,
     "answer": "will you",
-    "explanation": "一般祈使句要請對方做事時，可在句尾加 will you?，這裡是請學生關門。"
+    "explanation": "一般祈使句要請對方做事時，可在句尾加 will you?，這裡是請學生關門。",
+    "concept": "tag"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -263,7 +281,8 @@
     ],
     "correct": 2,
     "answer": "won't you",
-    "explanation": "邀請客人吃東西時，肯定祈使句後可接 won't you?，表達熱情招待的語氣。"
+    "explanation": "邀請客人吃東西時，肯定祈使句後可接 won't you?，表達熱情招待的語氣。",
+    "concept": "tag"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -277,7 +296,8 @@
     ],
     "correct": 1,
     "answer": "shall we / will you",
-    "explanation": "Let's go 包含說話者和聽者，接 shall we?。第二句的 let us 是請求對方允許「我們」離開，因此接 will you?。"
+    "explanation": "Let's go 包含說話者和聽者，接 shall we?。第二句的 let us 是請求對方允許「我們」離開，因此接 will you?。",
+    "concept": "tag"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -291,7 +311,8 @@
     ],
     "correct": 3,
     "answer": "and / or",
-    "explanation": "第一句說加快腳步就能準時抵達，用 and 連接照做的結果。第二句提醒再不快點就會錯過開頭，用 or 表示「否則」。"
+    "explanation": "第一句說加快腳步就能準時抵達，用 and 連接照做的結果。第二句提醒再不快點就會錯過開頭，用 or 表示「否則」。",
+    "concept": "connect"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -306,7 +327,8 @@
     "correct": 1,
     "answer": "No running.",
     "explanation": "公告寫著 Don't run in Room B。告示牌上可把 Don't run 簡寫成 No running，用 No 加動名詞表達禁止。No 也可以接名詞，如 No photos（禁止拍照）。",
-    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk.",
+    "concept": "imperative"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -321,7 +343,8 @@
     "correct": 0,
     "answer": "Wash his hands.",
     "explanation": "第一條寫著 Wash your hands before you enter Room A，要進入 Room A，必須先洗手。",
-    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk.",
+    "concept": "reading"
   },
   {
     "unit": "L3　祈使句與生活指示",
@@ -336,7 +359,8 @@
     "correct": 2,
     "answer": "Wait by the front desk for the guide.",
     "explanation": "公告要求較晚到的人在服務臺旁等候導覽員。即使知道同學在館內，也應先依集合指示等候。",
-    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk."
+    "passage": "Science Museum Visit\nFollow these rules today:\n• Wash your hands before you enter Room A.\n• Don't run in Room B.\n• Are you late? Wait for the guide by the front desk.",
+    "concept": "reading"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -350,7 +374,8 @@
     ],
     "correct": 1,
     "answer": "band",
-    "explanation": "band 指一起演奏的樂團。stage 是舞臺，concert 是演唱會，music video 是音樂影片。"
+    "explanation": "band 指一起演奏的樂團。stage 是舞臺，concert 是演唱會，music video 是音樂影片。",
+    "concept": "word"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -364,7 +389,8 @@
     ],
     "correct": 3,
     "answer": "Take a look at my new music video.",
-    "explanation": "take a look at 後面接想請對方看的事物，這裡是 Eva 的新音樂影片。"
+    "explanation": "take a look at 後面接想請對方看的事物，這裡是 Eva 的新音樂影片。",
+    "concept": "phrases"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -378,7 +404,8 @@
     ],
     "correct": 0,
     "answer": "play / listen to",
-    "explanation": "play the song 指播放歌曲。listen 後面要接受詞 it，需用 listen to it。"
+    "explanation": "play the song 指播放歌曲。listen 後面要接受詞 it，需用 listen to it。",
+    "concept": "phrases"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -392,7 +419,8 @@
     ],
     "correct": 2,
     "answer": "A reporter.",
-    "explanation": "June 訪問歌手，又為校刊寫報導，因此她在這個情境中擔任記者（reporter）。"
+    "explanation": "June 訪問歌手，又為校刊寫報導，因此她在這個情境中擔任記者（reporter）。",
+    "concept": "word"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -406,7 +434,8 @@
     ],
     "correct": 1,
     "answer": "What time is it now?",
-    "explanation": "It's ten past six. 用 It 作主詞報現在的時間。問現在幾點可用 What time is it now?"
+    "explanation": "It's ten past six. 用 It 作主詞報現在的時間。問現在幾點可用 What time is it now?",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -420,7 +449,8 @@
     ],
     "correct": 0,
     "answer": "What time does your brother get ready to go on stage?",
-    "explanation": "your brother 是第三人稱單數，問句用 does；後面的動詞還原為 get。get ready to go on stage 是準備好上臺。"
+    "explanation": "your brother 是第三人稱單數，問句用 does；後面的動詞還原為 get。get ready to go on stage 是準備好上臺。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -434,7 +464,8 @@
     ],
     "correct": 3,
     "answer": "What day is it today?",
-    "explanation": "Thursday 是星期四。詢問今天星期幾用 What day is it today?，回答可用 It 作主詞。"
+    "explanation": "Thursday 是星期四。詢問今天星期幾用 What day is it today?，回答可用 It 作主詞。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -448,7 +479,8 @@
     ],
     "correct": 2,
     "answer": "March twenty-first.",
-    "explanation": "日期中的 21st 讀作 twenty-first。twenty-one 是基數；表示幾號要用序數。"
+    "explanation": "日期中的 21st 讀作 twenty-first。twenty-one 是基數；表示幾號要用序數。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -462,7 +494,8 @@
     ],
     "correct": 0,
     "answer": "The date of the event.",
-    "explanation": "When 可詢問活動何時舉行。May 3rd 提供的是日期，即 5 月 3 日；這句話沒有說明星期幾或幾點。"
+    "explanation": "When 可詢問活動何時舉行。May 3rd 提供的是日期，即 5 月 3 日；這句話沒有說明星期幾或幾點。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -476,7 +509,8 @@
     ],
     "correct": 3,
     "answer": "What's the date today?",
-    "explanation": "October 2nd 是 10 月 2 日，回答的是日期。What's the date today? 可以用來詢問今天是幾月幾號。"
+    "explanation": "October 2nd 是 10 月 2 日，回答的是日期。What's the date today? 可以用來詢問今天是幾月幾號。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -490,7 +524,8 @@
     ],
     "correct": 1,
     "answer": "Eight oh five.",
-    "explanation": "8:05 的小時是 eight，兩位數分鐘 05 讀作 oh five。eight fifty 是 8:50。"
+    "explanation": "8:05 的小時是 eight，兩位數分鐘 05 讀作 oh five。eight fifty 是 8:50。",
+    "concept": "clock"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -504,7 +539,8 @@
     ],
     "correct": 2,
     "answer": "3:30",
-    "explanation": "half 是半小時，past 表示「過了」。half past three 是三點過半小時，即 3:30。"
+    "explanation": "half 是半小時，past 表示「過了」。half past three 是三點過半小時，即 3:30。",
+    "concept": "clock"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -518,7 +554,8 @@
     ],
     "correct": 3,
     "answer": "It starts at a quarter to eight.",
-    "explanation": "7:45 距離八點還有十五分鐘。a quarter 是十五分鐘，to 後面接下一個鐘點 eight。"
+    "explanation": "7:45 距離八點還有十五分鐘。a quarter 是十五分鐘，to 後面接下一個鐘點 eight。",
+    "concept": "clock"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -532,7 +569,8 @@
     ],
     "correct": 1,
     "answer": "It's nine o'clock.",
-    "explanation": "o'clock 用來表示整點。鐘面顯示 9:00 時就讀作 nine o'clock；若是九點半，則可讀作 nine thirty。"
+    "explanation": "o'clock 用來表示整點。鐘面顯示 9:00 時就讀作 nine o'clock；若是九點半，則可讀作 nine thirty。",
+    "concept": "clock"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -546,7 +584,8 @@
     ],
     "correct": 2,
     "answer": "Open: Sat. 12 p.m. / Close: Sun. 12 a.m.",
-    "explanation": "週六中午是 Saturday at noon，在購票畫面標成「Sat. 12 p.m.」；週日剛開始的午夜是 Sunday at midnight，標成「Sun. 12 a.m.」。"
+    "explanation": "週六中午是 Saturday at noon，在購票畫面標成「Sat. 12 p.m.」；週日剛開始的午夜是 Sunday at midnight，標成「Sun. 12 a.m.」。",
+    "concept": "clock"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -560,7 +599,8 @@
     ],
     "correct": 0,
     "answer": "Wednesday, February 4th",
-    "explanation": "星期和月份都要大寫字首。Wednesday 的拼字保留 d，February 的字首是大寫 F。"
+    "explanation": "星期和月份都要大寫字首。Wednesday 的拼字保留 d，February 的字首是大寫 F。",
+    "concept": "timequestion"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -574,7 +614,8 @@
     ],
     "correct": 1,
     "answer": "The band practices on Mondays.",
-    "explanation": "on Mondays 的複數 Mondays 表示每逢星期一，與 every Monday 相同。this Monday 和 next Monday 各指某一次。"
+    "explanation": "on Mondays 的複數 Mondays 表示每逢星期一，與 every Monday 相同。this Monday 和 next Monday 各指某一次。",
+    "concept": "timeprep"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -588,7 +629,8 @@
     ],
     "correct": 2,
     "answer": "in / at / on",
-    "explanation": "季節用 in winter，明確時刻用 at six。限定在星期五的傍晚，整組用 on Friday evening。"
+    "explanation": "季節用 in winter，明確時刻用 at six。限定在星期五的傍晚，整組用 on Friday evening。",
+    "concept": "timeprep"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -602,7 +644,8 @@
     ],
     "correct": 0,
     "answer": "in / in / on",
-    "explanation": "年份與月份各用 in；完整日期則用 on，所以是 in 2025、in November、on November 1st。"
+    "explanation": "年份與月份各用 in；完整日期則用 on，所以是 in 2025、in November、on November 1st。",
+    "concept": "timeprep"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -616,7 +659,8 @@
     ],
     "correct": 3,
     "answer": "We practice in the morning and play concerts at night.",
-    "explanation": "泛指早上用 in the morning，泛指夜間用 at night。"
+    "explanation": "泛指早上用 in the morning，泛指夜間用 at night。",
+    "concept": "timeprep"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -630,7 +674,8 @@
     ],
     "correct": 2,
     "answer": "We practice every Friday. The concert is tomorrow.",
-    "explanation": "every Friday 與 tomorrow 直接作時間副詞。last Friday、this Sunday、next Sunday、yesterday 在這些句子中也都直接使用。"
+    "explanation": "every Friday 與 tomorrow 直接作時間副詞。last Friday、this Sunday、next Sunday、yesterday 在這些句子中也都直接使用。",
+    "concept": "timeprep"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -645,7 +690,8 @@
     "correct": 3,
     "answer": "Shaking hands with the fans.",
     "explanation": "見面會在週六中午。文中寫道「You can shake hands with the band there.」，表示粉絲可以在現場與樂團成員握手。",
-    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog.",
+    "concept": "reading"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -660,7 +706,8 @@
     "correct": 1,
     "answer": "Fifteen minutes.",
     "explanation": "Nora 在下午 2:00 抵達，演唱會下午 2:15 開始，相差 15 分鐘。這裡要看演唱會的時間，而非見面會的 noon。",
-    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog.",
+    "concept": "reading"
   },
   {
     "unit": "L4　時間、星期與日期",
@@ -675,7 +722,8 @@
     "correct": 2,
     "answer": "A little dog is in the band's new music video.",
     "explanation": "週日上午的行程是和小狗拍音樂影片；在學校做音樂是平日的活動，見面會與演唱會都在週六。",
-    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+    "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog.",
+    "concept": "reading"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -689,7 +737,8 @@
     ],
     "correct": 0,
     "answer": "at",
-    "explanation": "演唱會開始的時刻用 at 連接，所以是 starts at 7:00 p.m.。"
+    "explanation": "演唱會開始的時刻用 at 連接，所以是 starts at 7:00 p.m.。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -703,7 +752,8 @@
     ],
     "correct": 2,
     "answer": "is watching",
-    "explanation": "Look! 提醒聽者看正在發生的事。主詞 John 用 is，觀看影片用 watch，所以是 is watching。"
+    "explanation": "Look! 提醒聽者看正在發生的事。主詞 John 用 is，觀看影片用 watch，所以是 is watching。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -717,7 +767,8 @@
     ],
     "correct": 2,
     "answer": "Are",
-    "explanation": "疑問句以 be 動詞開頭，最接近它的主詞是 you，因此選 Are。"
+    "explanation": "疑問句以 be 動詞開頭，最接近它的主詞是 you，因此選 Are。",
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -731,7 +782,8 @@
     ],
     "correct": 0,
     "answer": "or",
-    "explanation": "否定祈使句同時禁止吃和喝，用 or 連接兩個動詞。"
+    "explanation": "否定祈使句同時禁止吃和喝，用 or 連接兩個動詞。",
+    "concept": "connect"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -745,7 +797,8 @@
     ],
     "correct": 2,
     "answer": "7:30 p.m.",
-    "explanation": "at 後可以接精確時刻，at 7:30 p.m. 表示晚上七點半。"
+    "explanation": "at 後可以接精確時刻，at 7:30 p.m. 表示晚上七點半。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -759,7 +812,8 @@
     ],
     "correct": 1,
     "answer": "us",
-    "explanation": "to 是介系詞，後面用受格 us，表示「她對我們很好」。"
+    "explanation": "to 是介系詞，後面用受格 us，表示「她對我們很好」。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -773,7 +827,8 @@
     ],
     "correct": 0,
     "answer": "on",
-    "explanation": "Monday morning 是特定一天的早上，前面用 on。"
+    "explanation": "Monday morning 是特定一天的早上，前面用 on。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -787,7 +842,8 @@
     ],
     "correct": 1,
     "answer": "her",
-    "explanation": "Judy 是女生，cousin 前用形容詞性所有格 her，表示「她的」。"
+    "explanation": "Judy 是女生，cousin 前用形容詞性所有格 her，表示「她的」。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -801,7 +857,8 @@
     ],
     "correct": 1,
     "answer": "they can’t",
-    "explanation": "your cousins 是複數，簡答用 they。否定回答保留 can’t。"
+    "explanation": "your cousins 是複數，簡答用 they。否定回答保留 can’t。",
+    "concept": "can"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -815,7 +872,8 @@
     ],
     "correct": 0,
     "answer": "be nice",
-    "explanation": "be nice to someone 是「善待某人」。Let’s 後面接原形 be。"
+    "explanation": "be nice to someone 是「善待某人」。Let’s 後面接原形 be。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -829,7 +887,8 @@
     ],
     "correct": 2,
     "answer": "Please don’t",
-    "explanation": "圖書館要求安靜，用 Please don’t 加原形動詞提出禁止。"
+    "explanation": "圖書館要求安靜，用 Please don’t 加原形動詞提出禁止。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -843,7 +902,8 @@
     ],
     "correct": 1,
     "answer": "are having",
-    "explanation": "now 和「請勿打擾」表示學生正在考試。複數主詞 students 搭配 are having。"
+    "explanation": "now 和「請勿打擾」表示學生正在考試。複數主詞 students 搭配 are having。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -857,7 +917,8 @@
     ],
     "correct": 2,
     "answer": "What is; reading",
-    "explanation": "our son 是單數，問「正在做什麼」用 What is；「看漫畫」用 read，所以第二格填 reading。"
+    "explanation": "our son 是單數，問「正在做什麼」用 What is；「看漫畫」用 read，所以第二格填 reading。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -871,7 +932,8 @@
     ],
     "correct": 3,
     "answer": "them",
-    "explanation": "Robert 和 Larry 是兩人，在介系詞 with 後用複數受格 them。"
+    "explanation": "Robert 和 Larry 是兩人，在介系詞 with 後用複數受格 them。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -885,7 +947,8 @@
     ],
     "correct": 2,
     "answer": "Our; She",
-    "explanation": "teacher 前用 Our 表示「我們的」，下一句主詞用 She 指 Lisa。"
+    "explanation": "teacher 前用 Our 表示「我們的」，下一句主詞用 She 指 Lisa。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -899,7 +962,8 @@
     ],
     "correct": 0,
     "answer": "at nine thirty",
-    "explanation": "表示開始的時刻用 at。nine thirty 是九點半。"
+    "explanation": "表示開始的時刻用 at。nine thirty 是九點半。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -913,7 +977,8 @@
     ],
     "correct": 2,
     "answer": "It’s; Its",
-    "explanation": "It’s 是 It is 的縮寫，Its 則是「牠的」，後面接名詞 name。"
+    "explanation": "It’s 是 It is 的縮寫，Its 則是「牠的」，後面接名詞 name。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -927,7 +992,8 @@
     ],
     "correct": 0,
     "answer": "us",
-    "explanation": "Roy and I 對應 we，放在 with 後面要改用受格 us。"
+    "explanation": "Roy and I 對應 we，放在 with 後面要改用受格 us。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -941,7 +1007,8 @@
     ],
     "correct": 0,
     "answer": "make",
-    "explanation": "這裡用祈使句提醒對方務必準時。make sure 的 make 要用原形。"
+    "explanation": "這裡用祈使句提醒對方務必準時。make sure 的 make 要用原形。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -955,7 +1022,8 @@
     ],
     "correct": 0,
     "answer": "am not",
-    "explanation": "maybe 表示說話者不確定。主詞 I 搭配 am not sure。"
+    "explanation": "maybe 表示說話者不確定。主詞 I 搭配 am not sure。",
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -969,7 +1037,8 @@
     ],
     "correct": 3,
     "answer": "doing; is singing",
-    "explanation": "What’s 已含 is，第一格只需 doing；答句主詞 It 後需完整的 is singing。"
+    "explanation": "What’s 已含 is，第一格只需 doing；答句主詞 It 後需完整的 is singing。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -983,7 +1052,8 @@
     ],
     "correct": 3,
     "answer": "Students, please don’t run",
-    "explanation": "Students 是呼語，後面用逗號隔開；please don’t run in the classroom 是完整的否定祈使句。"
+    "explanation": "Students 是呼語，後面用逗號隔開；please don’t run in the classroom 是完整的否定祈使句。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -997,7 +1067,8 @@
     ],
     "correct": 0,
     "answer": "them",
-    "explanation": "close 的受詞是前面提到的兩本漫畫書，用受格 them。"
+    "explanation": "close 的受詞是前面提到的兩本漫畫書，用受格 them。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1011,7 +1082,8 @@
     ],
     "correct": 0,
     "answer": "from; to",
-    "explanation": "從下午兩點到五點，用 from 2:00 p.m. to 5:00 p.m.。"
+    "explanation": "從下午兩點到五點，用 from 2:00 p.m. to 5:00 p.m.。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1025,7 +1097,8 @@
     ],
     "correct": 3,
     "answer": "Please; Greg",
-    "explanation": "句首用 Please 加原形動詞 do；句尾呼語 Greg 要用逗號與前句隔開。"
+    "explanation": "句首用 Please 加原形動詞 do；句尾呼語 Greg 要用逗號與前句隔開。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1039,7 +1112,8 @@
     ],
     "correct": 2,
     "answer": "them",
-    "explanation": "markers 是複數，在動詞 like 後用受格 them。"
+    "explanation": "markers 是複數，在動詞 like 後用受格 them。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1053,7 +1127,8 @@
     ],
     "correct": 1,
     "answer": "for",
-    "explanation": "be ready for 後面接名詞 the party，表示「為派對做好準備」。"
+    "explanation": "be ready for 後面接名詞 the party，表示「為派對做好準備」。",
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1067,7 +1142,8 @@
     ],
     "correct": 2,
     "answer": "them",
-    "explanation": "the dolls 是複數，like 後用受格 them。"
+    "explanation": "the dolls 是複數，like 後用受格 them。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1081,7 +1157,8 @@
     ],
     "correct": 3,
     "answer": "them",
-    "explanation": "介系詞 of 後用受格。any of them 指 A 班學生當中的任何一人。"
+    "explanation": "介系詞 of 後用受格。any of them 指 A 班學生當中的任何一人。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1095,7 +1172,8 @@
     ],
     "correct": 1,
     "answer": "isn’t",
-    "explanation": "後句說爸爸無法陪我們，所以他沒空。單數主詞 Our father 用 isn’t。"
+    "explanation": "後句說爸爸無法陪我們，所以他沒空。單數主詞 Our father 用 isn’t。",
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1109,7 +1187,8 @@
     ],
     "correct": 2,
     "answer": "stand here, boys",
-    "explanation": "Please 後面用原形 stand；boys 是稱呼對象，前面加逗號。"
+    "explanation": "Please 後面用原形 stand；boys 是稱呼對象，前面加逗號。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1123,7 +1202,8 @@
     ],
     "correct": 2,
     "answer": "or",
-    "explanation": "否定祈使句用 or 並列兩個禁止的動作，課堂上既別看漫畫，也別講電話。"
+    "explanation": "否定祈使句用 or 並列兩個禁止的動作，課堂上既別看漫畫，也別講電話。",
+    "concept": "connect"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1137,7 +1217,8 @@
     ],
     "correct": 0,
     "answer": "it",
-    "explanation": "上週買的是 Fiona 提到的那件紅洋裝，用 it 指同一件物品。"
+    "explanation": "上週買的是 Fiona 提到的那件紅洋裝，用 it 指同一件物品。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1151,7 +1232,8 @@
     ],
     "correct": 2,
     "answer": "at seven p.m. today",
-    "explanation": "明確時刻用 at seven p.m.，today 前面不加時間介系詞。"
+    "explanation": "明確時刻用 at seven p.m.，today 前面不加時間介系詞。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1165,7 +1247,8 @@
     ],
     "correct": 3,
     "answer": "is having",
-    "explanation": "Everyone 視為單數，用 is。have a good time 的進行式是 is having a good time。"
+    "explanation": "Everyone 視為單數，用 is。have a good time 的進行式是 is having a good time。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1179,7 +1262,8 @@
     ],
     "correct": 1,
     "answer": "p.m.",
-    "explanation": "接下來要吃午餐，所以是中午十二點，即 12 p.m.。12 a.m. 是午夜。"
+    "explanation": "接下來要吃午餐，所以是中午十二點，即 12 p.m.。12 a.m. 是午夜。",
+    "concept": "clock"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1193,7 +1277,8 @@
     ],
     "correct": 1,
     "answer": "on; 不填",
-    "explanation": "此處用美式英文 on weekends 表示每逢週末。this weekend 前面不加介系詞。"
+    "explanation": "此處用美式英文 on weekends 表示每逢週末。this weekend 前面不加介系詞。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1207,7 +1292,8 @@
     ],
     "correct": 3,
     "answer": "them",
-    "explanation": "like 的對象是前文提及的兩個洋娃娃，用複數受格 them。"
+    "explanation": "like 的對象是前文提及的兩個洋娃娃，用複數受格 them。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1221,7 +1307,8 @@
     ],
     "correct": 0,
     "answer": "not go",
-    "explanation": "Let’s not 後接原形 go，表示建議大家別進去。"
+    "explanation": "Let’s not 後接原形 go，表示建議大家別進去。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1235,7 +1322,8 @@
     ],
     "correct": 2,
     "answer": "is having",
-    "explanation": "Everyone in my family 的核心主詞是 Everyone，用 is。玩得開心用 have a good time。"
+    "explanation": "Everyone in my family 的核心主詞是 Everyone，用 is。玩得開心用 have a good time。",
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1249,7 +1337,8 @@
     ],
     "correct": 0,
     "answer": "be; them",
-    "explanation": "be nice to 表示善待某人；用 them 指複數的 brothers，放在 with 後。"
+    "explanation": "be nice to 表示善待某人；用 them 指複數的 brothers，放在 with 後。",
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1263,7 +1352,8 @@
     ],
     "correct": 2,
     "answer": "Saturday evening",
-    "explanation": "on 可以接特定某天的晚上，組成 on Saturday evening。this Saturday 前不加 on。"
+    "explanation": "on 可以接特定某天的晚上，組成 on Saturday evening。this Saturday 前不加 on。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1277,7 +1367,8 @@
     ],
     "correct": 1,
     "answer": "On; is",
-    "explanation": "Saturday evening 是特定一天的晚上，用 On。everyone 作主詞時搭配單數 is。"
+    "explanation": "Saturday evening 是特定一天的晚上，用 On。everyone 作主詞時搭配單數 is。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1291,7 +1382,8 @@
     ],
     "correct": 0,
     "answer": "him",
-    "explanation": "以 him 指前面的單數寵物 Lucky，放在動詞 like 後作受詞。"
+    "explanation": "以 him 指前面的單數寵物 Lucky，放在動詞 like 後作受詞。",
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1305,7 +1397,8 @@
     ],
     "correct": 3,
     "answer": "is not free this weekend",
-    "explanation": "主詞是歌手 Billy Fujiki 一個人，要有單數動詞 is。be free 表示有空。"
+    "explanation": "主詞是歌手 Billy Fujiki 一個人，要有單數動詞 is。be free 表示有空。",
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1319,7 +1412,8 @@
     ],
     "correct": 1,
     "answer": "不填; on",
-    "explanation": "It’s eight p.m. 用來直接報時，時刻前不加 at；星期六前用 on。"
+    "explanation": "It’s eight p.m. 用來直接報時，時刻前不加 at；星期六前用 on。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1333,7 +1427,8 @@
     ],
     "correct": 3,
     "answer": "不填; 不填",
-    "explanation": "Today is Tuesday 是說今天星期幾；this Friday 自帶時間指示，兩格均不填。"
+    "explanation": "Today is Tuesday 是說今天星期幾；this Friday 自帶時間指示，兩格均不填。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1347,7 +1442,8 @@
     ],
     "correct": 0,
     "answer": "am",
-    "explanation": "or 連接兩個主詞，這裡動詞靠近 I，因此用 am。"
+    "explanation": "or 連接兩個主詞，這裡動詞靠近 I，因此用 am。",
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1361,7 +1457,8 @@
     ],
     "correct": 3,
     "answer": "不填; 不填",
-    "explanation": "Today is Wednesday 直接說今天星期幾；this Saturday 前不加介系詞。"
+    "explanation": "Today is Wednesday 直接說今天星期幾；this Saturday 前不加介系詞。",
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜文法選擇",
@@ -1375,7 +1472,8 @@
     ],
     "correct": 0,
     "answer": "can; Can",
-    "explanation": "Sue 說她的狗也會，因此 Rocky 會跳繩。詢問另一隻狗是否也會，用 Can your dog, Money?"
+    "explanation": "Sue 說她的狗也會，因此 Rocky 會跳繩。詢問另一隻狗是否也會，用 Can your dog, Money?",
+    "concept": "can"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1386,7 +1484,8 @@
     "kind": "sentence",
     "accept": [
       "Welcome to my birthday party this Sunday."
-    ]
+    ],
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1400,7 +1499,8 @@
       "Do not eat, drink, or speak loudly on the MRT.",
       "Do not eat, drink, or chat loudly on the MRT.",
       "No eating, drinking, or talking loudly on the MRT."
-    ]
+    ],
+    "concept": "connect"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1418,7 +1518,8 @@
       "Jacky’s singing and dancing on the stage.",
       "Jacky’s dancing and singing on stage.",
       "Jacky’s dancing and singing on the stage."
-    ]
+    ],
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1431,7 +1532,8 @@
       "Let’s go to the zoo with them.",
       "Let’s go with them to the zoo.",
       "Let’s go to the zoo together with them."
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1443,7 +1545,8 @@
     "accept": [
       "Who can jump rope but cannot play basketball?",
       "Who can skip rope but cannot play basketball?"
-    ]
+    ],
+    "concept": "can"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1465,7 +1568,8 @@
       "Everybody’s having a good time at the party.",
       "Everybody’s having a great time at the party.",
       "Everybody’s having fun at the party."
-    ]
+    ],
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1489,7 +1593,8 @@
       "Billy’s eating an apple, and so is his younger sister.",
       "Billy’s eating an apple, and so is his little sister.",
       "Billy’s eating an apple, and his sister is eating one, too."
-    ]
+    ],
+    "concept": "short"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1502,7 +1607,8 @@
       "Who are you waiting for?",
       "Whom are you waiting for?",
       "For whom are you waiting?"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1558,7 +1664,8 @@
       "The game is on Saturday at 6 p.m.",
       "The ball game is at six on Saturday evening.",
       "The game starts at six on Saturday evening."
-    ]
+    ],
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜全句翻譯（10 句）",
@@ -1578,7 +1685,8 @@
       "With this magical door, we can freely enter the museum anytime.",
       "We can enter the museum freely at any time with this magic door.",
       "With this magic door, we can freely enter the museum whenever we want."
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1590,7 +1698,8 @@
     "accept": [
       "don’t",
       "do not"
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1601,7 +1710,8 @@
     "kind": "gap",
     "accept": [
       "at"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1612,7 +1722,8 @@
     "kind": "gap",
     "accept": [
       "be"
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1623,7 +1734,8 @@
     "kind": "gap",
     "accept": [
       "taking"
-    ]
+    ],
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1634,7 +1746,8 @@
     "kind": "gap",
     "accept": [
       "to"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1645,7 +1758,8 @@
     "kind": "gap",
     "accept": [
       "use"
-    ]
+    ],
+    "concept": "can"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1657,7 +1771,8 @@
     "accept": [
       "don’t",
       "do not"
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1668,7 +1783,8 @@
     "kind": "gap",
     "accept": [
       "for"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1679,7 +1795,8 @@
     "kind": "gap",
     "accept": [
       "to"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1690,7 +1807,8 @@
     "kind": "gap",
     "accept": [
       "down"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1701,7 +1819,8 @@
     "kind": "gap",
     "accept": [
       "not"
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1712,7 +1831,8 @@
     "kind": "gap",
     "accept": [
       "on"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1724,7 +1844,8 @@
     "accept": [
       "close",
       "shut"
-    ]
+    ],
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1735,7 +1856,8 @@
     "kind": "gap",
     "accept": [
       "after"
-    ]
+    ],
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1746,7 +1868,8 @@
     "kind": "gap",
     "accept": [
       "front"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1758,7 +1881,8 @@
     "accept": [
       "follow",
       "obey"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1769,7 +1893,8 @@
     "kind": "gap",
     "accept": [
       "with"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1780,7 +1905,8 @@
     "kind": "gap",
     "accept": [
       "is"
-    ]
+    ],
+    "concept": "short"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1791,7 +1917,8 @@
     "kind": "gap",
     "accept": [
       "to"
-    ]
+    ],
+    "concept": "clock"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1802,7 +1929,8 @@
     "kind": "gap",
     "accept": [
       "walking"
-    ]
+    ],
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1813,7 +1941,8 @@
     "kind": "gap",
     "accept": [
       "at"
-    ]
+    ],
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1825,7 +1954,8 @@
     "accept": [
       "with",
       "to"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1836,7 +1966,8 @@
     "kind": "gap",
     "accept": [
       "listening"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1848,7 +1979,8 @@
     "accept": [
       "past",
       "after"
-    ]
+    ],
+    "concept": "clock"
   },
   {
     "unit": "題目卷｜翻譯關鍵填空",
@@ -1859,7 +1991,8 @@
     "kind": "gap",
     "accept": [
       "without"
-    ]
+    ],
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1873,7 +2006,8 @@
       "at this",
       "in this"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1887,7 +2021,8 @@
       "isn’t",
       "doesn’t to"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "can"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1901,7 +2036,8 @@
       "to fight",
       "fight"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1915,7 +2051,8 @@
       "you can",
       "it is"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "can"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1929,7 +2066,8 @@
       "it",
       "we"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "pronoun"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1943,7 +2081,8 @@
       "They are three o’clock",
       "It’s the third day"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "clock"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1957,7 +2096,8 @@
       "in front",
       "between"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1971,7 +2111,8 @@
       "Do they sitting",
       "Are they sitting"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1985,7 +2126,8 @@
       "to follow",
       "follow"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -1999,7 +2141,8 @@
       "or",
       "because he can"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "connect"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2013,7 +2156,8 @@
       "at this afternoon",
       "in this afternoon"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2027,7 +2171,8 @@
       "plays baseball",
       "to play baseball"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2041,7 +2186,8 @@
       "they’re take photos",
       "they taking photos"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2055,7 +2201,8 @@
       "Let’s to",
       "Let’s"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "imperative"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2069,7 +2216,8 @@
       "reading",
       "watching"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2083,7 +2231,8 @@
       "not can",
       "aren’t"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "can"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2097,7 +2246,8 @@
       "they can’t",
       "we aren’t"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "can"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2111,7 +2261,8 @@
       "are study",
       "studies"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2125,7 +2276,8 @@
       "doesn’t",
       "aren’t"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2139,7 +2291,8 @@
       "isn’t",
       "aren’t"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "short"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2153,7 +2306,8 @@
       "am not",
       "cannot to"
     ],
-    "correct": 2
+    "correct": 2,
+    "concept": "agree"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2167,7 +2321,8 @@
       "signs",
       "to sign"
     ],
-    "correct": 1
+    "correct": 1,
+    "concept": "progressive"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2181,7 +2336,8 @@
       "In Tuesdays, Wednesdays, and Thursdays",
       "Every Tuesdays, Wednesdays, and Thursdays"
     ],
-    "correct": 0
+    "correct": 0,
+    "concept": "timeprep"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2195,7 +2351,8 @@
       "of",
       "with"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "phrases"
   },
   {
     "unit": "題目卷｜翻譯選擇",
@@ -2209,6 +2366,7 @@
       "A good score is",
       "Good luck"
     ],
-    "correct": 3
+    "correct": 3,
+    "concept": "word"
   }
 ]

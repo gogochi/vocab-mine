@@ -1,3 +1,5 @@
+import { englishReview } from "./english-review.js";
+
 const subjects = {
   chinese: {
     name: "國文",
@@ -256,6 +258,7 @@ function subjectPage(key) {
       "redbtn",
       'data-subject="' + key + '"',
     ) +
+    (key === "english" ? link("english-review", "英文複習重點", "simple") : "") +
     "</div>" +
     (resume ? resumed(resume) : "") +
     '<div class="section-title"><h2>依單元練習</h2></div><div class="unit-list">' +
@@ -665,6 +668,7 @@ function mistakes() {
     '<div class="screen">' +
     back() +
     '<section class="frame"><h1>錯題簿</h1>' +
+    link("english-review", "英文複習重點", "simple small") +
     (ids.length
       ? "<p>目前有 " +
         ids.length +
@@ -744,6 +748,9 @@ function show(scroll = true) {
   else if (page === "subject") subjectPage(id);
   else if (page === "quiz") renderQuiz(id);
   else if (page === "result") result(id);
+  else if (page === "english-review")
+    main.innerHTML = '<div class="screen">' + back("subject/english", "英文測驗") +
+      englishReview(state.runs, byId, escape) + "</div>";
   else if (page === "mistakes") mistakes();
   else if (page === "records") records();
   else if (page === "updates")
