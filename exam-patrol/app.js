@@ -32,7 +32,7 @@ const subjects = {
   history: {
     name: "歷史",
     color: "#deb89a",
-    scope: "大航海時代的臺灣、原住民族與荷西政權的互動",
+    scope: "大航海時代的臺灣、清代的海防與建省、錯題加強",
   },
 };
 const main = document.querySelector("main");
