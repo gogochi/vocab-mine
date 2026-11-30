@@ -7,7 +7,7 @@ const subjects = {
   english: {
     name: "英文",
     color: "#c7bfdd",
-    scope: "L3 祈使句與教室規則、L4 時間日期與音樂活動",
+    scope: "L3、L4 課文重點、文法選擇、全句翻譯與關鍵填空",
   },
   math: {
     name: "數學",
@@ -278,7 +278,7 @@ function startRun(ids, label, scope) {
       !r.finished &&
       countDone(r) < r.ids.length &&
       r.scope === scope &&
-      (scope !== "wrong" || r.ids.join() === ids.join()),
+      (scope.startsWith("random:") || r.ids.join() === ids.join()),
   );
   if (existing) {
     location.hash = "quiz/" + existing.id;
@@ -409,11 +409,13 @@ function renderQuiz(runId) {
         .join("") +
       "</div>";
   } else if (!a.shown) {
+    const sentence = q.kind === "sentence";
+    const label = sentence ? "請輸入完整英文句子" : q.accept ? "填入答案" : "寫下你的答案與理由";
     inputs =
       '<label class="field-label" for="answer">' +
-      (q.accept ? "填入答案" : "寫下你的答案與理由") +
+      label +
       "</label>" +
-      (q.accept
+      (q.accept && !sentence
         ? '<input class="text-answer" id="answer" autocomplete="off" value="' +
           escape(a.value) +
           '">'
@@ -458,7 +460,7 @@ function renderQuiz(runId) {
     else if (q.accept && !a.ok && a.value.trim())
       feedback +=
         '<div class="actions">' +
-        action("yes", "我的寫法等值，改記答對", "small simple") +
+        action("yes", q.sub === "english" ? "我的譯法意思相同，改記答對" : "我的寫法等值，改記答對", "small simple") +
         "</div>";
     feedback += "</div>";
   }
@@ -535,7 +537,20 @@ function rational(v) {
     return (m[1] ? -1 : 1) * (Number(m[2] || 0) + Number(m[3]) / Number(m[4]));
   return /^-?\d+(?:\.\d+)?$/.test(s) ? Number(s) : NaN;
 }
+function englishAnswer(value) {
+  return value.normalize("NFKC").toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/\b([ap])\.m\.?/g, "$1m")
+    .replace(/\bdon't\b/g, "do not")
+    .replace(/\b(can't|can not)\b/g, "cannot")
+    .replace(/[.,?!，。！？]/g, " ")
+    .trim().replace(/\s+/g, " ");
+}
 function accepted(q, v) {
+  if (q.sub === "english") {
+    const answer = englishAnswer(v);
+    return q.accept.some((k) => englishAnswer(k) === answer);
+  }
   if (q.sub !== "math")
     return q.accept.some((k) => normalize(k) === normalize(v));
   // Keep the space between the whole number and a mixed fraction.

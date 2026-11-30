@@ -676,5 +676,1539 @@
     "answer": "A little dog is in the band's new music video.",
     "explanation": "週日上午的行程是和小狗拍音樂影片；在學校做音樂是平日的活動，見面會與演唱會都在週六。",
     "passage": "A Week with the Blue Cats\nOn weekdays, the Blue Cats, a popular band, make music at school. This weekend, everyone can see them at the park. On Saturday, there is a meet-and-greet at noon. You can shake hands with the band there. The concert starts at 2:15 p.m. on the big stage. After the first song, all the fans cheer. On Sunday morning, the band makes a music video with a cute little dog."
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "1",
+    "prompt": "Ken: What time is the concert? Ann: It starts ___ 7:00 p.m.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "不填"
+    ],
+    "correct": 0,
+    "answer": "at",
+    "explanation": "演唱會開始的時刻用 at 連接，所以是 starts at 7:00 p.m.。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "2",
+    "prompt": "Look! Brother John ___ a music video in the living room.",
+    "options": [
+      "watching",
+      "reading",
+      "is watching",
+      "is reading"
+    ],
+    "correct": 2,
+    "answer": "is watching",
+    "explanation": "Look! 提醒聽者看正在發生的事。主詞 John 用 is，觀看影片用 watch，所以是 is watching。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "3",
+    "prompt": "___ you or your brother at home now?",
+    "options": [
+      "Am",
+      "Is",
+      "Are",
+      "Be"
+    ],
+    "correct": 2,
+    "answer": "Are",
+    "explanation": "疑問句以 be 動詞開頭，最接近它的主詞是 you，因此選 Are。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "4",
+    "prompt": "Girls, don’t eat ___ drink here.",
+    "options": [
+      "or",
+      "and",
+      "for",
+      "with"
+    ],
+    "correct": 0,
+    "answer": "or",
+    "explanation": "否定祈使句同時禁止吃和喝，用 or 連接兩個動詞。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "5",
+    "prompt": "Grandma’s party is at ___, right（對的）?",
+    "options": [
+      "this week",
+      "Friday evening",
+      "7:30 p.m.",
+      "Friday mornings"
+    ],
+    "correct": 2,
+    "answer": "7:30 p.m.",
+    "explanation": "at 後可以接精確時刻，at 7:30 p.m. 表示晚上七點半。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "6",
+    "prompt": "Ms. Lee is our teacher. She is very nice to ___.",
+    "options": [
+      "we",
+      "us",
+      "I",
+      "our"
+    ],
+    "correct": 1,
+    "answer": "us",
+    "explanation": "to 是介系詞，後面用受格 us，表示「她對我們很好」。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "7",
+    "prompt": "Our cousin is coming to our house ___ Monday morning.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "不填"
+    ],
+    "correct": 0,
+    "answer": "on",
+    "explanation": "Monday morning 是特定一天的早上，前面用 on。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "8",
+    "prompt": "This is Judy, and I am ___ cousin.",
+    "options": [
+      "she",
+      "her",
+      "his",
+      "my"
+    ],
+    "correct": 1,
+    "answer": "her",
+    "explanation": "Judy 是女生，cousin 前用形容詞性所有格 her，表示「她的」。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "9",
+    "prompt": "Kiki: Can your cousins play with your doll? Mary: No, ___.",
+    "options": [
+      "you can’t",
+      "they can’t",
+      "we can’t",
+      "she can’t"
+    ],
+    "correct": 1,
+    "answer": "they can’t",
+    "explanation": "your cousins 是複數，簡答用 they。否定回答保留 can’t。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "10",
+    "prompt": "Let’s ___ to that new classmate.",
+    "options": [
+      "be nice",
+      "don’t fight",
+      "not wait",
+      "do not look"
+    ],
+    "correct": 0,
+    "answer": "be nice",
+    "explanation": "be nice to someone 是「善待某人」。Let’s 後面接原形 be。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "11",
+    "prompt": "You are in the library（圖書館）now. ___ talk to your friends. This is a quiet place.",
+    "options": [
+      "Let’s",
+      "Please not",
+      "Please don’t",
+      "I can"
+    ],
+    "correct": 2,
+    "answer": "Please don’t",
+    "explanation": "圖書館要求安靜，用 Please don’t 加原形動詞提出禁止。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "12",
+    "prompt": "Be quiet. The students ___ tests now. Please don’t disturb（打擾） them.",
+    "options": [
+      "can have",
+      "are having",
+      "have",
+      "has"
+    ],
+    "correct": 1,
+    "answer": "are having",
+    "explanation": "now 和「請勿打擾」表示學生正在考試。複數主詞 students 搭配 are having。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "13",
+    "prompt": "Max: ___ our son doing? Eva: Isn’t he ___ a comic book in his room?",
+    "options": [
+      "What are; studying",
+      "Are; reading",
+      "What is; reading",
+      "Is; studying"
+    ],
+    "correct": 2,
+    "answer": "What is; reading",
+    "explanation": "our son 是單數，問「正在做什麼」用 What is；「看漫畫」用 read，所以第二格填 reading。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "14",
+    "prompt": "Robert and Larry are my cousins. I play with ___.",
+    "options": [
+      "we",
+      "us",
+      "they",
+      "them"
+    ],
+    "correct": 3,
+    "answer": "them",
+    "explanation": "Robert 和 Larry 是兩人，在介系詞 with 後用複數受格 them。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "15",
+    "prompt": "___ English（英語）teacher, Lisa, is from America（美國）. ___ is tall and beautiful.",
+    "options": [
+      "Her; Her",
+      "My; Her",
+      "Our; She",
+      "We; She"
+    ],
+    "correct": 2,
+    "answer": "Our; She",
+    "explanation": "teacher 前用 Our 表示「我們的」，下一句主詞用 She 指 Lisa。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "16",
+    "prompt": "依課表，英文課在九點半開始。The English class starts ___.",
+    "options": [
+      "at nine thirty",
+      "on ten o’clock",
+      "Monday",
+      "in Wednesday"
+    ],
+    "correct": 0,
+    "answer": "at nine thirty",
+    "explanation": "表示開始的時刻用 at。nine thirty 是九點半。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "17",
+    "prompt": "___ my cat. ___ name is Mimi.",
+    "options": [
+      "Its; it’s",
+      "It is; It’s",
+      "It’s; Its",
+      "Its; Its"
+    ],
+    "correct": 2,
+    "answer": "It’s; Its",
+    "explanation": "It’s 是 It is 的縮寫，Its 則是「牠的」，後面接名詞 name。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "18",
+    "prompt": "Roy and I love our dad very much. He is busy, but he plays basketball with ___ after dinner.（用一個代名詞指 Roy 和我兩人。）",
+    "options": [
+      "us",
+      "them",
+      "me",
+      "him"
+    ],
+    "correct": 0,
+    "answer": "us",
+    "explanation": "Roy and I 對應 we，放在 with 後面要改用受格 us。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "19",
+    "prompt": "Jo won’t（將不）be happy if you’re late（遲到）for his party tonight（今晚）, so ___ sure that you arrive on time.〔114.會考〕",
+    "options": [
+      "make",
+      "makes",
+      "to make",
+      "is making"
+    ],
+    "correct": 0,
+    "answer": "make",
+    "explanation": "這裡用祈使句提醒對方務必準時。make sure 的 make 要用原形。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "20",
+    "prompt": "Maybe my dad is at home now, but I ___ sure.",
+    "options": [
+      "am not",
+      "can not",
+      "am",
+      "can be"
+    ],
+    "correct": 0,
+    "answer": "am not",
+    "explanation": "maybe 表示說話者不確定。主詞 I 搭配 am not sure。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "21",
+    "prompt": "Amy: What’s the bird ___ in the tree? Ken: It ___ in the tree.",
+    "options": [
+      "doing; singing",
+      "is doing; is singing",
+      "is doing; singing",
+      "doing; is singing"
+    ],
+    "correct": 3,
+    "answer": "doing; is singing",
+    "explanation": "What’s 已含 is，第一格只需 doing；答句主詞 It 後需完整的 is singing。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "22",
+    "prompt": "請先喊「同學們」，再提醒他們別跑。___ in the classroom. Please follow the rules.",
+    "options": [
+      "Students don’t run, please",
+      "Please don’t run, students",
+      "Please, students, not run",
+      "Students, please don’t run"
+    ],
+    "correct": 3,
+    "answer": "Students, please don’t run",
+    "explanation": "Students 是呼語，後面用逗號隔開；please don’t run in the classroom 是完整的否定祈使句。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "23",
+    "prompt": "Ben is reading two comic books in bed. His mom says, “It’s too late. Please close ___ and go to sleep now.”",
+    "options": [
+      "them",
+      "their",
+      "they",
+      "it"
+    ],
+    "correct": 0,
+    "answer": "them",
+    "explanation": "close 的受詞是前面提到的兩本漫畫書，用受格 them。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "24",
+    "prompt": "The ball game is ___ 2:00 p.m. ___ 5:00 p.m.",
+    "options": [
+      "from; to",
+      "at; at",
+      "on; to",
+      "for; at"
+    ],
+    "correct": 0,
+    "answer": "from; to",
+    "explanation": "從下午兩點到五點，用 from 2:00 p.m. to 5:00 p.m.。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "25",
+    "prompt": "___ do it for me, ___.",
+    "options": [
+      "Greg; please",
+      "Not; Greg",
+      "Greg; don’t",
+      "Please; Greg"
+    ],
+    "correct": 3,
+    "answer": "Please; Greg",
+    "explanation": "句首用 Please 加原形動詞 do；句尾呼語 Greg 要用逗號與前句隔開。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "26",
+    "prompt": "These markers are from my classmate, Lily. I like（喜歡） ___.",
+    "options": [
+      "it",
+      "they",
+      "them",
+      "their"
+    ],
+    "correct": 2,
+    "answer": "them",
+    "explanation": "markers 是複數，在動詞 like 後用受格 them。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "27",
+    "prompt": "Are you ready ___ the party tonight（今晚）?",
+    "options": [
+      "to",
+      "for",
+      "at",
+      "in"
+    ],
+    "correct": 1,
+    "answer": "for",
+    "explanation": "be ready for 後面接名詞 the party，表示「為派對做好準備」。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "28",
+    "prompt": "The dolls are very beautiful. Don’t you like（喜歡） ___?",
+    "options": [
+      "it",
+      "they",
+      "them",
+      "me"
+    ],
+    "correct": 2,
+    "answer": "them",
+    "explanation": "the dolls 是複數，like 後用受格 them。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "29",
+    "prompt": "Elsa: Do you know（知道）anyone（任何人）from Class A? Jeff: No, I don’t know any（任何一個）of ___.〔96.基測Ⅰ〕",
+    "options": [
+      "they",
+      "their",
+      "theirs",
+      "them"
+    ],
+    "correct": 3,
+    "answer": "them",
+    "explanation": "介系詞 of 後用受格。any of them 指 A 班學生當中的任何一人。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "30",
+    "prompt": "Our father ___ free this Saturday. He can’t be with us at home.",
+    "options": [
+      "is",
+      "isn’t",
+      "are",
+      "aren’t"
+    ],
+    "correct": 1,
+    "answer": "isn’t",
+    "explanation": "後句說爸爸無法陪我們，所以他沒空。單數主詞 Our father 用 isn’t。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "31",
+    "prompt": "Please ___.",
+    "options": [
+      "standing here, boys",
+      "not to stand here, boys",
+      "stand here, boys",
+      "be stand here, boys"
+    ],
+    "correct": 2,
+    "answer": "stand here, boys",
+    "explanation": "Please 後面用原形 stand；boys 是稱呼對象，前面加逗號。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "32",
+    "prompt": "Don’t read comic books ___ talk on the phone in class.",
+    "options": [
+      "and",
+      "but",
+      "or",
+      "不填"
+    ],
+    "correct": 2,
+    "answer": "or",
+    "explanation": "否定祈使句用 or 並列兩個禁止的動作，課堂上既別看漫畫，也別講電話。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "33",
+    "prompt": "Elise: I need（需要）a dress（洋裝）for tomorrow’s（明天）party（派對）, but I don’t have one. Fiona: Why don’t（為什麼不）you try on（試穿）my red one? I bought（買） ___ last week（週）.〔100.基測Ⅰ〕",
+    "options": [
+      "it",
+      "one",
+      "ones",
+      "them"
+    ],
+    "correct": 0,
+    "answer": "it",
+    "explanation": "上週買的是 Fiona 提到的那件紅洋裝，用 it 指同一件物品。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "34",
+    "prompt": "Maroon 5’s concert starts ___.",
+    "options": [
+      "seven p.m. today",
+      "on today seven p.m.",
+      "at seven p.m. today",
+      "on today seven o’clock"
+    ],
+    "correct": 2,
+    "answer": "at seven p.m. today",
+    "explanation": "明確時刻用 at seven p.m.，today 前面不加時間介系詞。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "35",
+    "prompt": "Everyone ___ a good time at my party now.",
+    "options": [
+      "play",
+      "is playing",
+      "have",
+      "is having"
+    ],
+    "correct": 3,
+    "answer": "is having",
+    "explanation": "Everyone 視為單數，用 is。have a good time 的進行式是 is having a good time。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "36",
+    "prompt": "Isn’t it twelve ___? Time for lunch（午餐）.",
+    "options": [
+      "a.m.",
+      "p.m.",
+      "in the morning",
+      "in the evening"
+    ],
+    "correct": 1,
+    "answer": "p.m.",
+    "explanation": "接下來要吃午餐，所以是中午十二點，即 12 p.m.。12 a.m. 是午夜。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "37",
+    "prompt": "請用美式英文表示「每逢週末」並保留原句的 weekends。My mom is free ___ weekends, but she is not free ___ this weekend.",
+    "options": [
+      "on; on",
+      "on; 不填",
+      "in; on",
+      "at; at"
+    ],
+    "correct": 1,
+    "answer": "on; 不填",
+    "explanation": "此處用美式英文 on weekends 表示每逢週末。this weekend 前面不加介系詞。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "38",
+    "prompt": "Mary got two dolls from her grandfather on her birthday, and she liked ___ very much.〔93.基測Ⅱ〕",
+    "options": [
+      "her",
+      "it",
+      "ones",
+      "them"
+    ],
+    "correct": 3,
+    "answer": "them",
+    "explanation": "like 的對象是前文提及的兩個洋娃娃，用複數受格 them。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "39",
+    "prompt": "It is not safe there. Let’s ___ inside.",
+    "options": [
+      "not go",
+      "don’t go",
+      "goes",
+      "can’t go"
+    ],
+    "correct": 0,
+    "answer": "not go",
+    "explanation": "Let’s not 後接原形 go，表示建議大家別進去。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "40",
+    "prompt": "Everyone in my family ___ a good time at the party this evening.",
+    "options": [
+      "are having",
+      "are playing",
+      "is having",
+      "is playing"
+    ],
+    "correct": 2,
+    "answer": "is having",
+    "explanation": "Everyone in my family 的核心主詞是 Everyone，用 is。玩得開心用 have a good time。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "41",
+    "prompt": "A: Abby, ___ nice to your brothers. Don’t fight with ___. B: OK, Dad.",
+    "options": [
+      "be; them",
+      "don’t be; him",
+      "be; him",
+      "don’t be; them"
+    ],
+    "correct": 0,
+    "answer": "be; them",
+    "explanation": "be nice to 表示善待某人；用 them 指複數的 brothers，放在 with 後。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "42",
+    "prompt": "Is Amanda’s party on ___?",
+    "options": [
+      "7:30 p.m.",
+      "this weekend",
+      "Saturday evening",
+      "this Saturday"
+    ],
+    "correct": 2,
+    "answer": "Saturday evening",
+    "explanation": "on 可以接特定某天的晚上，組成 on Saturday evening。this Saturday 前不加 on。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "43",
+    "prompt": "___ Saturday evening, everyone in the Wang family ___ happy.",
+    "options": [
+      "In; is",
+      "On; is",
+      "In; are",
+      "On; are"
+    ],
+    "correct": 1,
+    "answer": "On; is",
+    "explanation": "Saturday evening 是特定一天的晚上，用 On。everyone 作主詞時搭配單數 is。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "44",
+    "prompt": "Our family dog, Lucky, is really cute and smart. I like ___ very much.",
+    "options": [
+      "him",
+      "them",
+      "its",
+      "his"
+    ],
+    "correct": 0,
+    "answer": "him",
+    "explanation": "以 him 指前面的單數寵物 Lucky，放在動詞 like 後作受詞。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "45",
+    "prompt": "Our favorite singer, Billy Fujiki, ___.",
+    "options": [
+      "are shaking hands with fans",
+      "are from Japan（日本）",
+      "singing and dancing on the stage",
+      "is not free this weekend"
+    ],
+    "correct": 3,
+    "answer": "is not free this weekend",
+    "explanation": "主詞是歌手 Billy Fujiki 一個人，要有單數動詞 is。be free 表示有空。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "46",
+    "prompt": "It’s ___ eight p.m. ___ Saturday. They are at the concert.",
+    "options": [
+      "at; on",
+      "不填; on",
+      "at; 不填",
+      "不填; 不填"
+    ],
+    "correct": 1,
+    "answer": "不填; on",
+    "explanation": "It’s eight p.m. 用來直接報時，時刻前不加 at；星期六前用 on。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "47",
+    "prompt": "Today is ___ Tuesday. Is Grandma’s birthday（生日） ___ this Friday?",
+    "options": [
+      "on; 不填",
+      "不填; on",
+      "on; on",
+      "不填; 不填"
+    ],
+    "correct": 3,
+    "answer": "不填; 不填",
+    "explanation": "Today is Tuesday 是說今天星期幾；this Friday 自帶時間指示，兩格均不填。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "48",
+    "prompt": "You or I ___ careful enough.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correct": 0,
+    "answer": "am",
+    "explanation": "or 連接兩個主詞，這裡動詞靠近 I，因此用 am。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "49",
+    "prompt": "Today is ___ Wednesday, and Grandma’s birthday（生日）is ___ this Saturday.",
+    "options": [
+      "on; 不填",
+      "不填; on",
+      "on; on",
+      "不填; 不填"
+    ],
+    "correct": 3,
+    "answer": "不填; 不填",
+    "explanation": "Today is Wednesday 直接說今天星期幾；this Saturday 前不加介系詞。"
+  },
+  {
+    "unit": "題目卷｜文法選擇",
+    "number": "50",
+    "prompt": "用一般肯定形式詢問另一隻狗的能力。Liz: My dog, Rocky, ___ jump rope. ___ your dog, Money? Sue: He can, too. Let Rocky and Money jump rope at the park.",
+    "options": [
+      "can; Can",
+      "can’t; Can’t",
+      "can; Can’t",
+      "can’t; Can"
+    ],
+    "correct": 0,
+    "answer": "can; Can",
+    "explanation": "Sue 說她的狗也會，因此 Rocky 會跳繩。詢問另一隻狗是否也會，用 Can your dog, Money?"
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "1",
+    "prompt": "這星期日，歡迎來我的生日派對。",
+    "answer": "Welcome to my birthday party this Sunday.",
+    "explanation": "Welcome to 加上活動名稱；this Sunday 表示這個星期日，前面不用 on。",
+    "kind": "sentence",
+    "accept": [
+      "Welcome to my birthday party this Sunday."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "3",
+    "prompt": "不要在捷運裡飲食或大聲聊天。",
+    "answer": "Do not eat, drink, or talk loudly on the MRT.",
+    "explanation": "禁止做三件事，用否定祈使句 Don’t 開頭，最後兩個動作用 or 連接。",
+    "kind": "sentence",
+    "accept": [
+      "Do not eat, drink, or talk loudly on the MRT.",
+      "Do not eat, drink, or speak loudly on the MRT.",
+      "Do not eat, drink, or chat loudly on the MRT.",
+      "No eating, drinking, or talking loudly on the MRT."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "7",
+    "prompt": "Jacky 正在舞臺上一邊唱歌一邊跳舞。",
+    "answer": "Jacky is singing and dancing on stage.",
+    "explanation": "Jacky 是一個人，進行式用 is。singing 和 dancing 共用同一個 be 動詞。",
+    "kind": "sentence",
+    "accept": [
+      "Jacky is singing and dancing on stage.",
+      "Jacky is singing and dancing on the stage.",
+      "Jacky is dancing and singing on stage.",
+      "Jacky is dancing and singing on the stage.",
+      "Jacky’s singing and dancing on stage.",
+      "Jacky’s singing and dancing on the stage.",
+      "Jacky’s dancing and singing on stage.",
+      "Jacky’s dancing and singing on the stage."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "10",
+    "prompt": "讓我們一起和他們去動物園。",
+    "answer": "Let’s go to the zoo with them.",
+    "explanation": "Let’s 後面接原形 go 表示邀大家一起去。with 是介系詞，後面用受格 them。",
+    "kind": "sentence",
+    "accept": [
+      "Let’s go to the zoo with them.",
+      "Let’s go with them to the zoo.",
+      "Let’s go to the zoo together with them."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "13",
+    "prompt": "誰會跳繩但不會打籃球呢？",
+    "answer": "Who can jump rope but cannot play basketball?",
+    "explanation": "Who 本身就是主詞，直接接 can；but 連接「會」和「不會」的兩項能力。",
+    "kind": "sentence",
+    "accept": [
+      "Who can jump rope but cannot play basketball?",
+      "Who can skip rope but cannot play basketball?"
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "30",
+    "prompt": "每個人正在派對上玩得愉快。",
+    "answer": "Everyone is having a good time at the party.",
+    "explanation": "Everyone 雖然指很多人，文法上視為單數。have a good time 的進行式是 is having a good time。",
+    "kind": "sentence",
+    "accept": [
+      "Everyone is having a good time at the party.",
+      "Everyone is having a great time at the party.",
+      "Everyone is having fun at the party.",
+      "Everybody is having a good time at the party.",
+      "Everybody is having a great time at the party.",
+      "Everybody is having fun at the party.",
+      "Everyone’s having a good time at the party.",
+      "Everyone’s having a great time at the party.",
+      "Everyone’s having fun at the party.",
+      "Everybody’s having a good time at the party.",
+      "Everybody’s having a great time at the party.",
+      "Everybody’s having fun at the party."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "33",
+    "prompt": "Billy 正在吃一顆蘋果，而他妹妹也是。",
+    "answer": "Billy is eating an apple, and his sister is, too.",
+    "explanation": "妹妹也正在做同一件事，可用 is, too 或 so is 省略重複的動作。",
+    "kind": "sentence",
+    "accept": [
+      "Billy is eating an apple, and his sister is, too.",
+      "Billy is eating an apple, and his little sister is, too.",
+      "Billy is eating an apple, and his younger sister is, too.",
+      "Billy is eating an apple, and so is his sister.",
+      "Billy is eating an apple, and so is his younger sister.",
+      "Billy is eating an apple, and so is his little sister.",
+      "Billy is eating an apple, and his sister is eating one, too.",
+      "Billy’s eating an apple, and his sister is, too.",
+      "Billy’s eating an apple, and his little sister is, too.",
+      "Billy’s eating an apple, and his younger sister is, too.",
+      "Billy’s eating an apple, and so is his sister.",
+      "Billy’s eating an apple, and so is his younger sister.",
+      "Billy’s eating an apple, and so is his little sister.",
+      "Billy’s eating an apple, and his sister is eating one, too."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "37",
+    "prompt": "Bob 的回答是 “I’m waiting for my wife.” 請只翻譯 Mia 的問句：「你正在等誰？」",
+    "answer": "Who are you waiting for?",
+    "explanation": "wait for 表示「等待某人」。把等待的對象換成 who 並移到句首，句尾仍保留 for。",
+    "kind": "sentence",
+    "accept": [
+      "Who are you waiting for?",
+      "Whom are you waiting for?",
+      "For whom are you waiting?"
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "51",
+    "prompt": "球賽在周六晚上 6 點。",
+    "answer": "The ball game is at six p.m. on Saturday.",
+    "explanation": "幾點開賽用 at，星期幾用 on。at six p.m. on Saturday 同時交代時刻和日期。",
+    "kind": "sentence",
+    "accept": [
+      "The ball game is at six p.m. on Saturday.",
+      "The ball game is at six p.m. on Saturday evening.",
+      "The ball game is at 6 p.m. on Saturday.",
+      "The ball game is at 6 p.m. on Saturday evening.",
+      "The ball game is at 6:00 p.m. on Saturday.",
+      "The ball game is at 6:00 p.m. on Saturday evening.",
+      "The ball game is at six o’clock on Saturday evening.",
+      "The ball game starts at six p.m. on Saturday.",
+      "The ball game starts at six p.m. on Saturday evening.",
+      "The ball game starts at 6 p.m. on Saturday.",
+      "The ball game starts at 6 p.m. on Saturday evening.",
+      "The ball game starts at 6:00 p.m. on Saturday.",
+      "The ball game starts at 6:00 p.m. on Saturday evening.",
+      "The ball game starts at six o’clock on Saturday evening.",
+      "The game is at six p.m. on Saturday.",
+      "The game is at six p.m. on Saturday evening.",
+      "The game is at 6 p.m. on Saturday.",
+      "The game is at 6 p.m. on Saturday evening.",
+      "The game is at 6:00 p.m. on Saturday.",
+      "The game is at 6:00 p.m. on Saturday evening.",
+      "The game is at six o’clock on Saturday evening.",
+      "The game starts at six p.m. on Saturday.",
+      "The game starts at six p.m. on Saturday evening.",
+      "The game starts at 6 p.m. on Saturday.",
+      "The game starts at 6 p.m. on Saturday evening.",
+      "The game starts at 6:00 p.m. on Saturday.",
+      "The game starts at 6:00 p.m. on Saturday evening.",
+      "The game starts at six o’clock on Saturday evening.",
+      "The ballgame is at six p.m. on Saturday.",
+      "The ballgame is at six p.m. on Saturday evening.",
+      "The ballgame is at 6 p.m. on Saturday.",
+      "The ballgame is at 6 p.m. on Saturday evening.",
+      "The ballgame is at 6:00 p.m. on Saturday.",
+      "The ballgame is at 6:00 p.m. on Saturday evening.",
+      "The ballgame is at six o’clock on Saturday evening.",
+      "The ballgame starts at six p.m. on Saturday.",
+      "The ballgame starts at six p.m. on Saturday evening.",
+      "The ballgame starts at 6 p.m. on Saturday.",
+      "The ballgame starts at 6 p.m. on Saturday evening.",
+      "The ballgame starts at 6:00 p.m. on Saturday.",
+      "The ballgame starts at 6:00 p.m. on Saturday evening.",
+      "The ballgame starts at six o’clock on Saturday evening.",
+      "The ball game is on Saturday at six p.m.",
+      "The game is on Saturday at 6 p.m.",
+      "The ball game is at six on Saturday evening.",
+      "The game starts at six on Saturday evening."
+    ]
+  },
+  {
+    "unit": "題目卷｜全句翻譯（10 句）",
+    "number": "57",
+    "prompt": "有了這個魔法門，我們可以隨時自由進入博物館。",
+    "answer": "With this magic door, we can enter the museum freely at any time.",
+    "explanation": "With this magic door 說明藉助的工具。enter 後面直接接地點，at any time 表示「隨時」。",
+    "kind": "sentence",
+    "accept": [
+      "With this magic door, we can enter the museum freely at any time.",
+      "With this magic door, we can enter the museum freely anytime.",
+      "With this magic door, we can freely enter the museum at any time.",
+      "With this magic door, we can freely enter the museum anytime.",
+      "With this magical door, we can enter the museum freely at any time.",
+      "With this magical door, we can enter the museum freely anytime.",
+      "With this magical door, we can freely enter the museum at any time.",
+      "With this magical door, we can freely enter the museum anytime.",
+      "We can enter the museum freely at any time with this magic door.",
+      "With this magic door, we can freely enter the museum whenever we want."
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "2",
+    "prompt": "請不要在書本上畫畫。\nPlease ___ draw on the books.",
+    "answer": "don’t",
+    "explanation": "否定祈使句用 don’t 或 do not 加原形 draw。",
+    "kind": "gap",
+    "accept": [
+      "don’t",
+      "do not"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "5",
+    "prompt": "請看一看這支影片。\nPlease take a look ___ this video.",
+    "answer": "at",
+    "explanation": "take a look at 表示「看一看」，at 後面接要看的對象。",
+    "kind": "gap",
+    "accept": [
+      "at"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "6",
+    "prompt": "學生們，在實驗室裡請小心。\nStudents, please ___ careful in the lab.",
+    "answer": "be",
+    "explanation": "careful 是形容詞，祈使句要用原形 be 接上它。",
+    "kind": "gap",
+    "accept": [
+      "be"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "8",
+    "prompt": "我的朋友們和我正在動物園裡拍照。\nMy friends and I are ___ photos at the zoo.",
+    "answer": "taking",
+    "explanation": "take photos 指拍照。現在進行式中，take 去掉字尾 e 再加 -ing。",
+    "kind": "gap",
+    "accept": [
+      "taking"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "12",
+    "prompt": "請善待你的同學們。（「請」放句首）\nPlease be nice ___ your classmates.",
+    "answer": "to",
+    "explanation": "be nice to someone 表示「善待某人」。",
+    "kind": "gap",
+    "accept": [
+      "to"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "14",
+    "prompt": "我們在教室裡不能使用手機。\nWe can’t ___ cellphones in the classroom.",
+    "answer": "use",
+    "explanation": "can’t 後接原形動詞。use cellphones 是「使用手機」。",
+    "kind": "gap",
+    "accept": [
+      "use"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "17",
+    "prompt": "請安靜並且不要在教室裡奔跑。（「請」放句首）\nPlease be quiet and ___ run in the classroom.",
+    "answer": "don’t",
+    "explanation": "前一項要求安靜，後一項禁止奔跑，所以 run 前要加 don’t 或 do not。",
+    "kind": "gap",
+    "accept": [
+      "don’t",
+      "do not"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "18",
+    "prompt": "Liz：他們正在做什麼？ Max：他們正在等公車。\nLiz: What are they doing? Max: They are waiting ___ the bus.",
+    "answer": "for",
+    "explanation": "wait for the bus 表示「等公車」，for 引出等候的對象。",
+    "kind": "gap",
+    "accept": [
+      "for"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "20",
+    "prompt": "讓我們一起唱歌並隨著音樂跳舞吧。\nLet’s sing and dance ___ the music.",
+    "answer": "to",
+    "explanation": "dance to the music 表示「隨著音樂跳舞」。",
+    "kind": "gap",
+    "accept": [
+      "to"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "22",
+    "prompt": "請在筆記本上面寫下你的名字。（「請」放句首）\nPlease write ___ your name on the cover of your notebook.",
+    "answer": "down",
+    "explanation": "write down 是「寫下」。這裡也可以換個語序說 write your name down。",
+    "kind": "gap",
+    "accept": [
+      "down"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "24",
+    "prompt": "我們不要在教室裡玩球或追逐。\nLet’s ___ play ball or run after each other in the classroom.",
+    "answer": "not",
+    "explanation": "否定建議用 Let’s not 加原形動詞；or 連接兩個希望大家別做的動作。",
+    "kind": "gap",
+    "accept": [
+      "not"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "26",
+    "prompt": "爸爸正在客廳裡講電話而媽媽在書房閱讀。\nDad is talking ___ the phone in the living room, and Mom is reading in the study.",
+    "answer": "on",
+    "explanation": "talk on the phone 表示「講電話」。",
+    "kind": "gap",
+    "accept": [
+      "on"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "28",
+    "prompt": "Zoe，請不要關教室的門。\nZoe, please don’t ___ the classroom door.",
+    "answer": "close",
+    "explanation": "close the door 表示「關門」。don’t 後面要填原形。",
+    "kind": "gap",
+    "accept": [
+      "close",
+      "shut"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "31",
+    "prompt": "我們在下課後和他們一起玩遊戲吧。\nLet’s play games with them ___ class.",
+    "answer": "after",
+    "explanation": "after class 指「下課後」；in class 是「上課中」。",
+    "kind": "gap",
+    "accept": [
+      "after"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "34",
+    "prompt": "Josh：妳正在學校前面做什麼？ Lisa：我正在等我媽媽。\nJosh: What are you doing in ___ of the school? Lisa: I’m waiting for my mom.",
+    "answer": "front",
+    "explanation": "in front of 表示「在……前面」。front 放在 in 和 of 之間。",
+    "kind": "gap",
+    "accept": [
+      "front"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "35",
+    "prompt": "我們遵守博物館裡的規定吧。\nLet’s ___ the rules in the museum.",
+    "answer": "follow",
+    "explanation": "遵守規則可以說 follow the rules 或 obey the rules。",
+    "kind": "gap",
+    "accept": [
+      "follow",
+      "obey"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "38",
+    "prompt": "Sam，請用鉛筆畫圖。\nSam, please draw a picture ___ a pencil.",
+    "answer": "with",
+    "explanation": "with a pencil 用介系詞 with 表示畫圖時使用的工具。",
+    "kind": "gap",
+    "accept": [
+      "with"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "41",
+    "prompt": "Joe：誰正在使用廁所呢？ Meg：是爸爸。\nJoe: Who is using the bathroom? Meg: Dad ___.",
+    "answer": "is",
+    "explanation": "簡短回答可保留原問句的 be 動詞，Dad is 代表 Dad is using the bathroom。",
+    "kind": "gap",
+    "accept": [
+      "is"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "44",
+    "prompt": "Max：現在是差十五分鐘到五點嗎？ Liz：是的，現在是四點四十五分。\nMax: Is it a quarter ___ five now? Liz: Yes, it’s four forty-five.",
+    "answer": "to",
+    "explanation": "差十五分鐘到五點，用 a quarter to five，也就是 4:45。",
+    "kind": "gap",
+    "accept": [
+      "to"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "46",
+    "prompt": "Jason 的爺爺正在公園裡溜狗。\nJason’s grandpa is ___ his dog in the park.",
+    "answer": "walking",
+    "explanation": "walk the dog 是「遛狗」；進行式是 is walking his dog。",
+    "kind": "gap",
+    "accept": [
+      "walking"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "48",
+    "prompt": "今晚六點半我父母在家。\nMy parents are at home ___ six thirty this evening.",
+    "answer": "at",
+    "explanation": "at six thirty 表示「在六點半」，this evening 表示今晚。",
+    "kind": "gap",
+    "accept": [
+      "at"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "50",
+    "prompt": "Tina 正在她的房間裡和朋友講電話。\nTina is talking on the phone ___ her friend in her bedroom.",
+    "answer": "with",
+    "explanation": "與朋友通話可以說 talk on the phone with her friend，也可用 to 指說話的對象。",
+    "kind": "gap",
+    "accept": [
+      "with",
+      "to"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "53",
+    "prompt": "大夥，準備好加入演唱會並開心聽音樂了沒?\nGuys, are you ready for the concert and ready to have a great time ___ to music?",
+    "answer": "listening",
+    "explanation": "have a great time 後可接動名詞，listen 變成 listening，後面的 to 引出音樂。",
+    "kind": "gap",
+    "accept": [
+      "listening"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "56",
+    "prompt": "現在是晚上 7:45 嗎? 不，是早上 8:15。\nA: Is it a quarter to eight p.m.? B: No, it’s a quarter ___ eight a.m.",
+    "answer": "past",
+    "explanation": "早上 8:15 是八點「過」十五分鐘，用 a quarter past eight，也可說 a quarter after eight。",
+    "kind": "gap",
+    "accept": [
+      "past",
+      "after"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯關鍵填空",
+    "number": "59",
+    "prompt": "那些恐龍正在追有香蕉的猴子們嗎? 不，他們追沒香蕉的猴子。\nAre those dinosaurs running after the monkeys with bananas? No, they’re chasing the ones ___ bananas.",
+    "answer": "without",
+    "explanation": "with bananas 是「有香蕉的」，without bananas 是「沒有香蕉的」。the ones 代替另一群猴子。",
+    "kind": "gap",
+    "accept": [
+      "without"
+    ]
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "4",
+    "prompt": "棒球比賽在這個星期六。我們一起去看吧！\nThe baseball game is ___ Saturday. Let’s go watch it together!",
+    "answer": "this",
+    "explanation": "this Saturday 已直接指出哪一天，前面不再加介系詞。",
+    "options": [
+      "on this",
+      "this",
+      "at this",
+      "in this"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "9",
+    "prompt": "我姐姐不會唱歌，但她會跳舞。\nMy sister ___ sing, but she can dance.",
+    "answer": "can’t",
+    "explanation": "前半句說姐姐沒有唱歌的能力，用 can’t 加原形 sing。",
+    "options": [
+      "can’t",
+      "can",
+      "isn’t",
+      "doesn’t to"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "11",
+    "prompt": "A: 老師，他們在打架。B:學生們，不要在學校打架。打架是不對的。\nA: They’re fighting! B: Students, don’t ___ at school. It’s wrong to fight.",
+    "answer": "fight",
+    "explanation": "don’t 後接原形 fight。最後一句的 It’s wrong to fight 表示打架是不對的。",
+    "options": [
+      "fights",
+      "fighting",
+      "to fight",
+      "fight"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "15",
+    "prompt": "我能和那隻黑狗玩嗎？ 當然能。\nA: Can I play with that black dog? B: Of course ___ .",
+    "answer": "you can",
+    "explanation": "回答對方「我可以嗎？」要改用 you，並保留助動詞 can。",
+    "options": [
+      "I am",
+      "you do",
+      "you can",
+      "it is"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "16",
+    "prompt": "看！那隻狗會跳繩。我們和它一起玩吧。\nLook! That dog can jump rope. Let’s play with ___.",
+    "answer": "it",
+    "explanation": "with 後面要接受格代名詞。前面只提到一隻狗，用 it 代替。",
+    "options": [
+      "its",
+      "they",
+      "it",
+      "we"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "19",
+    "prompt": "Alex：現在幾點了？ Sam：現在是三點鐘。\nAlex: What time is it? Sam: ___.",
+    "answer": "It’s three o’clock",
+    "explanation": "報時用 It’s 加時刻，three o’clock 是三點整。",
+    "options": [
+      "There are three clocks",
+      "It’s three o’clock",
+      "They are three o’clock",
+      "It’s the third day"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "21",
+    "prompt": "這隻貓正在沙發上爺爺的旁邊睡覺。\nThe cat is sleeping ___ Grandpa on the sofa.",
+    "answer": "next to",
+    "explanation": "在爺爺旁邊可用 next to Grandpa。between 要交代兩個對象。",
+    "options": [
+      "next to",
+      "out of",
+      "in front",
+      "between"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "23",
+    "prompt": "他們正坐在沙發上看電視嗎？\n___ on the sofa and watching TV?",
+    "answer": "Are they sitting",
+    "explanation": "問他們是否正在做某事，把 are 移到主詞 they 前面，後面接 sitting 和 watching。",
+    "options": [
+      "They sit",
+      "Are they sit",
+      "Do they sitting",
+      "Are they sitting"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "25",
+    "prompt": "同學們，讓我們一起聽老師說，遵守實驗室規則，並且注意安全。\nClass, let’s listen to the teacher, ___ the lab rules, and be safe.",
+    "answer": "follow",
+    "explanation": "let’s 後並列三個原形動詞：listen、follow 和 be。follow the rules 表示遵守規則。",
+    "options": [
+      "following",
+      "follows",
+      "to follow",
+      "follow"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "27",
+    "prompt": "他表弟不會唱歌也不會跳舞。\nHis cousin can’t sing ___ dance.",
+    "answer": "or",
+    "explanation": "「不會唱也不會跳」是兩件事都不會，用 can’t sing or dance。",
+    "options": [
+      "so",
+      "but he can",
+      "or",
+      "because he can"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "29",
+    "prompt": "今天下午我們一起在公園打籃球吧。\nLet’s play basketball in the park ___.",
+    "answer": "this afternoon",
+    "explanation": "this afternoon 是「今天下午」，整組可直接放在句尾。",
+    "options": [
+      "on this afternoon",
+      "this afternoon",
+      "at this afternoon",
+      "in this afternoon"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "32",
+    "prompt": "不要在我的房間裡打棒球。\nDon’t ___ in my room.",
+    "answer": "play baseball",
+    "explanation": "棒球運動用 play baseball，放在 Don’t 後面用原形 play。",
+    "options": [
+      "play baseball",
+      "playing baseball",
+      "plays baseball",
+      "to play baseball"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "36",
+    "prompt": "Ann：他們正在畫圖嗎？ Bob：不，他們正在拍照。\nAnn: Are they drawing pictures? Bob: No, ___.",
+    "answer": "they’re taking photos",
+    "explanation": "對話問的是正在做什麼，要用 they’re taking photos 表示他們正在拍照。",
+    "options": [
+      "they’re taking photos",
+      "they take draw",
+      "they’re take photos",
+      "they taking photos"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "39",
+    "prompt": "你餓了嗎？讓我們一起吃蘋果或者香蕉。\nAre you hungry? ___ eat apples or bananas.",
+    "answer": "Let’s",
+    "explanation": "提議大家一起吃時，用 Let’s 接原形 eat，or 連接兩種水果供選擇。",
+    "options": [
+      "Lets us",
+      "Let we",
+      "Let’s to",
+      "Let’s"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "40",
+    "prompt": "我的姐姐正在床上看漫畫書。\nMy sister is ___ comic books in bed.",
+    "answer": "reading",
+    "explanation": "讀漫畫書用 read comic books，進行式是 is reading。",
+    "options": [
+      "seeing",
+      "looking",
+      "reading",
+      "watching"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "42",
+    "prompt": "你不能在飯廳裡讀漫畫書。\nYou ___ read comic books in the dining room.",
+    "answer": "can’t",
+    "explanation": "表示「不能」用 can’t 加原形動詞 read。",
+    "options": [
+      "don’t be",
+      "can’t",
+      "not can",
+      "aren’t"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "43",
+    "prompt": "Amy：我們可以在博物館裡飲食嗎？ Ben：不，我們不行。\nAmy: Can we eat or drink in the museum? Ben: No, ___.",
+    "answer": "we can’t",
+    "explanation": "Amy 問「我們可不可以」，Ben 以同一群人的角度回答 No, we can’t。",
+    "options": [
+      "we don’t",
+      "we can’t",
+      "they can’t",
+      "we aren’t"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "45",
+    "prompt": "我們正在公園畫圖而他們在圖書館讀書。\nWe are drawing pictures in the park, and they ___ in the library.",
+    "answer": "are studying",
+    "explanation": "另一群人也正在做某事，複數 they 加 are studying。",
+    "options": [
+      "are studying",
+      "is studying",
+      "are study",
+      "studies"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "47",
+    "prompt": "他們正在上課中說話。他們沒遵守班規。\nThey are talking in class. They ___ following the class rules.",
+    "answer": "aren’t",
+    "explanation": "following 是現在分詞，複數 they 的否定進行式是 they aren’t following。",
+    "options": [
+      "isn’t",
+      "don’t",
+      "doesn’t",
+      "aren’t"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "49",
+    "prompt": "Mike 正在教室裡睡覺，但是 David 沒有。\nMike is sleeping in the classroom, but David ___.",
+    "answer": "isn’t",
+    "explanation": "用 David isn’t 省略重複的 sleeping in the classroom，保留前句的 be 動詞。",
+    "options": [
+      "doesn’t",
+      "can’t",
+      "isn’t",
+      "aren’t"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "52",
+    "prompt": "Eric 可能是 Evon 的弟弟嗎? 我不確定。\nCan Eric be Evon’s younger brother? I ___ sure.",
+    "answer": "am not",
+    "explanation": "用 I am not sure 表示「我不確定」。sure 是形容詞，前面用 be 動詞。",
+    "options": [
+      "do not",
+      "not am",
+      "am not",
+      "cannot to"
+    ],
+    "correct": 2
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "54",
+    "prompt": "那電影明星正在舞台上為他的粉絲簽照嗎?\nIs that movie star ___ photos for his fans on stage?",
+    "answer": "signing",
+    "explanation": "正在為粉絲簽名用 be signing，問句把 is 移到主詞前。",
+    "options": [
+      "sign",
+      "signing",
+      "signs",
+      "to sign"
+    ],
+    "correct": 1
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "55",
+    "prompt": "你星期幾有英文課? 每星期二、三、和四。\nA: What days do you have English class? B: ___.",
+    "answer": "On Tuesdays, Wednesdays, and Thursdays",
+    "explanation": "規律重複的星期可用 on 加複數的星期名稱。也能說 Every Tuesday, Wednesday, and Thursday。",
+    "options": [
+      "On Tuesdays, Wednesdays, and Thursdays",
+      "At Tuesday, Wednesday, and Thursday",
+      "In Tuesdays, Wednesdays, and Thursdays",
+      "Every Tuesdays, Wednesdays, and Thursdays"
+    ],
+    "correct": 0
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "58",
+    "prompt": "那些國小學生們正在用毛筆寫字嗎? 是的，他們是。\nAre those elementary school students writing ___ brushes? Yes, they are.",
+    "answer": "with",
+    "explanation": "用毛筆寫字是 write with brushes。with 引出使用的工具。",
+    "options": [
+      "at",
+      "from",
+      "of",
+      "with"
+    ],
+    "correct": 3
+  },
+  {
+    "unit": "題目卷｜翻譯選擇",
+    "number": "60",
+    "prompt": "祝福考得好且周末愉快。\n___ on your test, and have a great weekend!",
+    "answer": "Good luck",
+    "explanation": "祝別人考試順利，常說 Good luck on your test!；have a great weekend 是祝對方週末愉快。",
+    "options": [
+      "Good at",
+      "Be a grade",
+      "A good score is",
+      "Good luck"
+    ],
+    "correct": 3
   }
 ]
