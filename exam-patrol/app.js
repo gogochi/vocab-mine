@@ -766,10 +766,11 @@ main.addEventListener("input", (e) => {
   document.getElementById("check").disabled = !a.value.trim();
 });
 main.addEventListener("keydown", (e) => {
-  if (e.target.matches("input#answer") && e.key === "Enter" && !e.isComposing) {
-    e.preventDefault();
-    document.getElementById("check")?.click();
-  }
+  if (e.target.id !== "answer" || e.key !== "Enter" || e.shiftKey) return;
+  // Some IMEs send keyCode 229 when Enter confirms a candidate.
+  if (e.isComposing || e.keyCode === 229) return;
+  e.preventDefault();
+  document.getElementById("check")?.click();
 });
 main.addEventListener("click", (e) => {
   if (e.target.closest('a[href^="#quiz/"]')) playCue("dispatch");
