@@ -280,7 +280,6 @@ function shuffle(ids) {
 }
 function startRun(ids, label, scope) {
   if (!ids.length) return;
-  playCue("dispatch");
   const existing = orderedRuns().find(
     (r) =>
       !r.finished &&
@@ -289,9 +288,14 @@ function startRun(ids, label, scope) {
       (scope.startsWith("random:") || r.ids.join() === ids.join()),
   );
   if (existing) {
+    playCue("dispatch");
     location.hash = "quiz/" + existing.id;
     return;
   }
+  createRun(ids, label, scope);
+}
+function createRun(ids, label, scope) {
+  playCue("dispatch");
   const id =
     Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
   state.runs[id] = {
@@ -492,6 +496,7 @@ function renderQuiz(runId) {
       : !a.shown
         ? check + action("skip", "暫時不會", "simple small")
         : "") +
+    action("restart", "重新測驗", "simple small") +
     "</div>";
   main.innerHTML =
     '<div class="screen">' +
@@ -639,6 +644,7 @@ function result(runId) {
       ? "簡答依自評結果計入。"
       : "") +
     '</p><div class="actions">' +
+    action("restart", "重新測驗", "simple") +
     (r.ids.some((id) => r.responses[id]?.ok === false)
       ? action("retry", "重練本次錯題", "redbtn", 'data-run="' + r.id + '"')
       : "") +
@@ -843,6 +849,10 @@ main.addEventListener("click", (e) => {
     return;
   }
   const r = state.runs[route()[1]];
+  if (act === "restart" && r) {
+    createRun(r.ids.slice(), r.label, r.scope);
+    return;
+  }
   if (!r || r.finished) return;
   const q = byId.get(r.ids[r.at]),
     a = getResponse(r, q.id);
