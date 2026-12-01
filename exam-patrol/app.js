@@ -31,6 +31,11 @@ const subjects = {
     color: "#a8cbd0",
     scope: "分子與化學式、物質分類、原子計數與粒子圖",
   },
+  geography: {
+    name: "地理",
+    color: "#b4d4ca",
+    scope: "L3 地形與地形圖、L4 海岸與島嶼、讀圖與錯題加強",
+  },
   history: {
     name: "歷史",
     color: "#deb89a",
