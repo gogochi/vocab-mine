@@ -263,6 +263,7 @@ function subjectPage(key) {
       "redbtn",
       'data-subject="' + key + '"',
     ) +
+    action("restart-subject", "重新作答", "yellow", 'data-subject="' + key + '"') +
     (key === "english" ? link("english-review", "英文複習重點", "simple") : "") +
     "</div>" +
     (resume ? resumed(resume) : "") +
@@ -810,8 +811,9 @@ main.addEventListener("click", (e) => {
     );
     return;
   }
-  if (act === "start-subject") {
-    startRun(
+  if (act === "start-subject" || act === "restart-subject") {
+    const begin = act === "restart-subject" ? createRun : startRun;
+    begin(
       s.items.map((q) => q.id),
       s.name + "全科測驗",
       el.dataset.subject + ":all",
