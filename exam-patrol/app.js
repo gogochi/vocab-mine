@@ -230,7 +230,11 @@ function subjectPage(key) {
   const units = groups
     .map((items, i) => {
       const name = escape(items[0].unit.replaceAll("｜", " · "));
-      return `<button type="button" class="unit" data-act="start-unit" data-subject="${key}" data-unit="${i}"><span>${name}</span><span>${progressText(items, attempted)}　→</span></button>`;
+      const attrs = `data-subject="${key}" data-unit="${i}"`;
+      return `<div class="unit-row">
+        <button type="button" class="unit" data-act="start-unit" ${attrs}><span>${name}</span><span>${progressText(items, attempted)}　→</span></button>
+        ${action("restart-unit", "重新作答", "small yellow", `${attrs} aria-label="重新作答：${name}"`)}
+      </div>`;
     })
     .join("");
   const questionList = groups
@@ -263,7 +267,6 @@ function subjectPage(key) {
       "redbtn",
       'data-subject="' + key + '"',
     ) +
-    action("restart-subject", "重新作答", "yellow", 'data-subject="' + key + '"') +
     (key === "english" ? link("english-review", "英文複習重點", "simple") : "") +
     "</div>" +
     (resume ? resumed(resume) : "") +
@@ -811,18 +814,18 @@ main.addEventListener("click", (e) => {
     );
     return;
   }
-  if (act === "start-subject" || act === "restart-subject") {
-    const begin = act === "restart-subject" ? createRun : startRun;
-    begin(
+  if (act === "start-subject") {
+    startRun(
       s.items.map((q) => q.id),
       s.name + "全科測驗",
       el.dataset.subject + ":all",
     );
     return;
   }
-  if (act === "start-unit") {
+  if (act === "start-unit" || act === "restart-unit") {
     const u = [...new Set(s.items.map((q) => q.unit))][Number(el.dataset.unit)];
-    startRun(
+    const begin = act === "restart-unit" ? createRun : startRun;
+    begin(
       s.items.filter((q) => q.unit === u).map((q) => q.id),
       s.name + " · " + u,
       el.dataset.subject + ":" + el.dataset.unit,
