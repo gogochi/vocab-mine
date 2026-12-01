@@ -4,7 +4,7 @@ const subjects = {
   chinese: {
     name: "國文",
     color: "#efa38a",
-    scope: "論語選、背影、心囚、貪睡的長頸鹿與語文常識",
+    scope: "論語選、背影、心囚、貪睡的長頸鹿、語文常識與文言文精選（唐宋詩十首）",
   },
   english: {
     name: "英文",
